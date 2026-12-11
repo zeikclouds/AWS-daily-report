@@ -1,0 +1,2455 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Daily Report — Checklist Report Update Status</title>
+  <link rel="icon" type="image/png" href="aws-logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== AUTH SCREEN: SPLIT LOGIN & SIGN UP ==================== -->
+  <div class="auth-overlay" id="authOverlay">
+    <div class="auth-split">
+      <!-- Left Curved Navy Hero Panel -->
+      <div class="auth-hero-pane">
+        <div class="auth-hero-inner">
+          <!-- Custom Flat Illustration: Laptop + Padlock + Person -->
+          <svg class="auth-illustration" viewBox="0 0 360 245" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Ground shadow -->
+            <ellipse cx="78" cy="222" rx="46" ry="7" fill="#d8e6f0" opacity="0.92" />
+            <!-- Laptop body -->
+            <rect x="114" y="54" width="194" height="126" rx="10" fill="#2c3347" stroke="#3f4863" stroke-width="2" />
+            <rect x="122" y="62" width="178" height="106" rx="5" fill="#ffffff" />
+            <circle cx="211" cy="58" r="2.2" fill="#94a3b8" />
+            <!-- Screen UI card -->
+            <rect x="142" y="92" width="138" height="44" rx="4" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+            <circle cx="158" cy="114" r="9" fill="#cbd5e1" />
+            <rect x="176" y="105" width="84" height="4.5" rx="2.2" fill="#cbd5e1" />
+            <rect x="176" y="116" width="66" height="4.5" rx="2.2" fill="#e2e8f0" />
+            <!-- Laptop base -->
+            <path d="M114 180H308L332 204C334 206 332.5 210 329 210H93C89.5 210 88 206 90 204L114 180Z" fill="#3a4157" />
+            <path d="M90 204H332V210C332 213 329.5 215 326 215H96C92.5 215 90 213 90 210V204Z" fill="#262c3d" />
+            <rect x="136" y="185" width="150" height="12" rx="2" fill="#2b3145" />
+            <rect x="190" y="200" width="42" height="6" rx="2" fill="#232838" />
+            <!-- Padlock circular badge -->
+            <circle cx="295" cy="70" r="27" fill="#292d40" />
+            <rect x="284" y="67" width="22" height="16" rx="3" fill="#ffffff" />
+            <path d="M289 67V62.5C289 59.1 291.7 56.5 295 56.5C298.3 56.5 301 59.1 301 62.5V67" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+            <circle cx="295" cy="74.5" r="2" fill="#292d40" />
+            <!-- Standing person leaning beside laptop -->
+            <path d="M71 58C71 48 80 44 89 47C98 50 100 62 96 72C94 76 86 78 78 75C72 72 71 65 71 58Z" fill="#262c3d" />
+            <circle cx="84" cy="63" r="9.5" fill="#f7b7a3" />
+            <path d="M74 60C76 53 84 51 92 54C93 58 91 61 88 61C84 61 82 58 79 60C77 61 75 61 74 60Z" fill="#262c3d" />
+            <rect x="81" y="71" width="6" height="9" rx="3" fill="#f7b7a3" />
+            <!-- Arms -->
+            <path d="M74 82L54 96L72 108" stroke="#f7b7a3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M96 82L108 104L120 96" stroke="#f7b7a3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- White shirt -->
+            <path d="M72 78H97L102 95L95 97L93 122H74L71 96L66 94L72 78Z" fill="#ffffff" />
+            <!-- Dark pants & casual crossed leg pose -->
+            <path d="M73 120H94L97 156L84 166L92 178L77 182L70 162L73 120Z" fill="#262c3d" />
+            <path d="M73 121L68 178L72 216H81L82 175L89 124Z" fill="#2d3448" />
+            <path d="M84 148L104 168L92 184L82 176L91 168L78 156Z" fill="#1e2433" />
+            <!-- Shoe -->
+            <ellipse cx="78" cy="218" rx="9" ry="4" fill="#1e2433" />
+          </svg>
+
+          <h1 class="auth-hero-title">Hi! Welcome Back</h1>
+          <p class="auth-hero-sub">Manage all your accounts &amp; reports anywhere</p>
+        </div>
+
+        <!-- Smooth S-Curve Wave Divider -->
+        <svg class="auth-wave-svg" viewBox="0 0 120 800" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M120 0 H68 C16 140 0 280 28 395 C56 510 105 630 22 800 H120 Z" class="auth-wave-accent" />
+          <path d="M120 0 H78 C28 140 12 280 40 395 C68 510 115 630 34 800 H120 Z" class="auth-wave-fill" />
+        </svg>
+      </div>
+
+      <!-- Right Form Canvas Matching System Theme -->
+      <div class="auth-form-pane">
+        <button type="button" class="icon-btn auth-theme-btn" id="authThemeToggleBtn" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <div class="auth-card">
+          <h2 class="auth-page-heading" id="authHeading">LOGIN PAGE</h2>
+
+          <!-- Sign In Form -->
+          <form id="loginForm" class="auth-form" novalidate>
+            <div class="auth-icon-field">
+              <span class="auth-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 4.5a3 3 0 1 1-3 3 3 3 0 0 1 3-3zm0 13a7.2 7.2 0 0 1-5.6-2.7c.03-1.9 3.7-2.9 5.6-2.9s5.57 1 5.6 2.9A7.2 7.2 0 0 1 12 19.5z"/>
+                </svg>
+              </span>
+              <input type="text" id="loginAccountId" autocomplete="username" placeholder="e.g., YMXXXXX" aria-label="Account ID or Username" required />
+            </div>
+
+            <div class="auth-icon-field">
+              <span class="auth-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                  <path d="M7.5 14a4.5 4.5 0 1 1 4.24-6H21a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-1v1.5a1 1 0 0 1-2 0V12h-2v1.5a1 1 0 0 1-2 0V12h-2.26A4.5 4.5 0 0 1 7.5 14zm0-6.5a2 2 0 1 0 2 2 2 2 0 0 0-2-2z"/>
+                </svg>
+              </span>
+              <input type="password" id="loginPassword" autocomplete="current-password" placeholder="Password" aria-label="Password" required />
+              <button type="button" class="pwd-eye-btn" data-toggle-pwd="loginPassword" aria-label="Show or hide password">Show</button>
+            </div>
+
+            <div class="auth-error" id="loginError" hidden></div>
+
+            <button type="submit" class="btn auth-btn-primary">Log In</button>
+            <button type="button" class="btn auth-btn-outline" data-auth-tab="register">Sign Up</button>
+
+            <div class="auth-forgot-row">
+              <button type="button" class="auth-forgot-link" id="forgotPwdLink">Forgot Password?</button>
+              <button type="button" class="auth-admin-fill-link" id="fillAdminBtn" title="Auto-fill Admin account (admin001 / password)">Admin Quick Fill</button>
+            </div>
+
+            <div class="auth-note" id="forgotPwdNote" hidden>
+              Please contact your Administrator (<strong>admin001</strong>) to retrieve or reset your password.
+            </div>
+          </form>
+
+          <!-- Register Account Form -->
+          <form id="registerForm" class="auth-form" hidden novalidate>
+            <div class="auth-icon-field">
+              <span class="auth-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                  <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.33 0-8 2.17-8 4.5V20h16v-1.5c0-2.33-3.67-4.5-8-4.5z"/>
+                </svg>
+              </span>
+              <input type="text" id="regName" placeholder="Full Name" aria-label="Full Name" required />
+            </div>
+
+            <div class="auth-icon-field">
+              <span class="auth-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 4.5a3 3 0 1 1-3 3 3 3 0 0 1 3-3zm0 13a7.2 7.2 0 0 1-5.6-2.7c.03-1.9 3.7-2.9 5.6-2.9s5.57 1 5.6 2.9A7.2 7.2 0 0 1 12 19.5z"/>
+                </svg>
+              </span>
+              <input type="text" id="regAccountId" placeholder="e.g., YMXXXXX (starts with YM)" aria-label="Account ID starting with YM" required />
+            </div>
+
+            <div class="auth-icon-field">
+              <span class="auth-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                  <path d="M7.5 14a4.5 4.5 0 1 1 4.24-6H21a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-1v1.5a1 1 0 0 1-2 0V12h-2v1.5a1 1 0 0 1-2 0V12h-2.26A4.5 4.5 0 0 1 7.5 14zm0-6.5a2 2 0 1 0 2 2 2 2 0 0 0-2-2z"/>
+                </svg>
+              </span>
+              <input type="password" id="regPassword" autocomplete="new-password" placeholder="Create Password (min 4 chars)" aria-label="Create Password" required />
+              <button type="button" class="pwd-eye-btn" data-toggle-pwd="regPassword" aria-label="Show or hide password">Show</button>
+            </div>
+
+            <div class="auth-icon-field">
+              <span class="auth-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                  <path d="M18 8h-1V6a5 5 0 0 0-10 0v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 2-2 2 2 0 0 1-2 2zm3-9H9V6a3 3 0 0 1 6 0z"/>
+                </svg>
+              </span>
+              <input type="password" id="regConfirmPassword" autocomplete="new-password" placeholder="Confirm Password" aria-label="Confirm Password" required />
+            </div>
+
+            <div class="auth-note">
+              User IDs must start with <strong>YM</strong> (e.g., <code>YM12345</code>). New accounts start with <strong>Empty Settings</strong> (Account Profile &amp; Change Password only) until Admin grants access.
+            </div>
+
+            <div class="auth-error" id="registerError" hidden></div>
+
+            <button type="submit" class="btn auth-btn-primary">Create Account</button>
+            <button type="button" class="btn auth-btn-outline" data-auth-tab="login">Back to Log In</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-shell" id="appShell" hidden>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-mark">
+            <img src="aws-logo.png" alt="AWS Daily Report logo" class="brand-logo-img" />
+          </div>
+          <div>
+            <div class="brand-name">AWS DAILY REPORT</div>
+            <div class="brand-sub">Checklist Report Update Status</div>
+          </div>
+        </div>
+        <button type="button" class="icon-btn mobile-only" id="closeSidebarBtn" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-menu-list" id="sidebarMenuList" role="tablist" aria-orientation="vertical">
+        <button type="button" class="nav-item active" data-menu-key="dashboard" data-view="dashboard" data-perm="dashboard" role="tab" aria-selected="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="9" rx="1.5"/>
+            <rect x="14" y="3" width="7" height="5" rx="1.5"/>
+            <rect x="14" y="12" width="7" height="9" rx="1.5"/>
+            <rect x="3" y="16" width="7" height="5" rx="1.5"/>
+          </svg>
+          <span>Summary Dashboard</span>
+        </button>
+
+        <button type="button" class="nav-item" id="navDailyAwsBtn" data-menu-key="daily-report-aws" data-view="daily-report-aws" data-perm="dailyReportAws" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M3 9h18"/>
+            <path d="M3 15h18"/>
+            <path d="M9 3v18"/>
+          </svg>
+          <span>Daily Report AWS</span>
+          <span class="nav-badge" id="navDailyAwsPct">0%</span>
+        </button>
+
+        <button type="button" class="nav-item" id="navEmailGenBtn" data-menu-key="email-generate" data-view="email-generate" data-perm="dailyReportAws" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="M22 6l-10 7L2 6"/>
+          </svg>
+          <span>Email Generate</span>
+        </button>
+
+        <button type="button" class="nav-item" id="navHqAwsBladeBtn" data-menu-key="hq-aws-blade" data-view="hq-aws-blade" data-perm="hqAwsBlade" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+          <span>Under HQ / AWS Blade</span>
+          <span class="nav-badge" id="navHqAwsBladeCount">0</span>
+        </button>
+
+        <button type="button" class="nav-item" id="navAccountProfileBtn" data-menu-key="employees" data-view="employees" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          <span>Account Profile</span>
+          <span class="nav-badge" id="navEmployeeCount">0</span>
+        </button>
+
+        <div class="sidebar-section aws-sidebar-section" data-menu-key="aws-project" data-perm="awsProject">
+          <div class="sidebar-label-row">
+            <span class="sidebar-label">AWS Project (Fri–Thu)</span>
+            <span class="aws-badge">AWS</span>
+          </div>
+          <div class="aws-sidebar-card" id="sidebarAwsWidget"></div>
+        </div>
+
+        <div class="sidebar-section teton3-sidebar-section" data-menu-key="teton3pds-l11" data-perm="teton3pdsL11">
+          <div class="sidebar-label">Teton3pds Rack</div>
+          <button type="button" class="nav-item" id="navTeton3L11Btn" data-view="teton3pds-l11" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="6" rx="1.5"/>
+              <rect x="2" y="10" width="20" height="6" rx="1.5"/>
+              <rect x="2" y="17" width="20" height="4" rx="1"/>
+              <circle cx="6" cy="6" r="1"/>
+              <circle cx="6" cy="13" r="1"/>
+            </svg>
+            <span>Teton3pds L11</span>
+            <span class="nav-badge" id="navTeton3RackCount">0</span>
+          </button>
+        </div>
+
+        <div class="sidebar-section nonteton-sidebar-section" data-menu-key="non-teton-rack" data-perm="nonTetonRack">
+          <div class="sidebar-label">Non Teton Rack</div>
+          <button type="button" class="nav-item" id="navNonTetonRackBtn" data-view="non-teton-rack" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="6" rx="1.5"/>
+              <rect x="2" y="10" width="20" height="6" rx="1.5"/>
+              <rect x="2" y="17" width="20" height="4" rx="1"/>
+              <line x1="6" y1="6" x2="10" y2="6"/>
+              <line x1="6" y1="13" x2="10" y2="13"/>
+            </svg>
+            <span>Non Teton Rack</span>
+            <span class="nav-badge" id="navNonTetonRackCount">0</span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user-box" id="sidebarUserBox"></div>
+        <button type="button" class="btn btn-ghost btn-sm sidebar-arrange-btn" id="sidebarArrangeMenuBtn" data-admin-only="true" title="Administrator setting: Rearrange sidebar menu up and down">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 15l5 5 5-5"/><path d="M7 9l5-5 5 5"/></svg>
+          Arrange Menu (↑ / ↓)
+        </button>
+        <div class="data-controls" data-admin-only="true">
+          <button type="button" class="btn btn-ghost btn-sm" id="backupJsonBtn" title="Download JSON backup of all accounts and records">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Backup
+          </button>
+          <label class="btn btn-ghost btn-sm file-trigger" title="Restore accounts and records from JSON backup">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            Import
+            <input type="file" id="importJsonInput" accept="application/json,.json" hidden />
+          </label>
+          <button type="button" class="btn btn-ghost btn-sm" id="resetDemoBtn" title="Restore built-in sample data">
+            Reset
+          </button>
+        </div>
+        <div class="storage-note" id="storageNoteText">Saved locally in browser storage</div>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+
+    <!-- Main Workspace -->
+    <div class="main-area">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-only" id="openSidebarBtn" aria-label="Open navigation menu">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div>
+            <h1 class="page-title" id="pageTitle">Account Profile</h1>
+            <p class="page-subtitle" id="pageSubtitle">Manage account credentials, passwords, and access permissions.</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-ghost btn-sm admin-online-topbar-btn" id="topbarOnlineUsersBtn" data-admin-only="true" title="View currently online users">
+            <span class="online-pulse-dot" aria-hidden="true"></span>
+            <span id="topbarOnlineCountText">1 Online</span>
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm lan-share-btn" id="lanShareBtn" title="Share on Local Network (Laptop & Mobile)">
+            <span class="lan-dot local" id="lanStatusDot" aria-hidden="true"></span>
+            <span id="lanStatusLabel">LAN Share</span>
+          </button>
+          <button type="button" class="btn btn-secondary" id="quickAddEmployeeBtn" data-admin-only="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+            <span>New Account</span>
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="topbarSignOutBtn" title="Sign out of current account">
+            Sign Out
+          </button>
+          <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Print Report Header (Visible only when printing) -->
+      <div class="print-header">
+        <div>
+          <h2>AWS DAILY REPORT — Checklist Report Update Status</h2>
+          <p id="printMeta"></p>
+        </div>
+      </div>
+
+      <!-- Main Content Views -->
+      <main class="content">
+        <!-- ==================== VIEW 1: SUMMARY DASHBOARD ==================== -->
+        <section class="view active" id="view-dashboard" aria-label="Summary Dashboard">
+          <!-- Dashboard Filters (AWS 4 Projects) -->
+          <div class="filter-bar card">
+            <div class="filter-group" style="min-width:215px">
+              <label for="dashWeekFilter">Weekly Cycle (Friday – Thursday)</label>
+              <select id="dashWeekFilter"></select>
+            </div>
+            <div class="filter-group">
+              <label for="dashProjectFilter">AWS Project</label>
+              <select id="dashProjectFilter">
+                <option value="all">All 4 Projects</option>
+                <option value="headnode_l10">Headnode L10</option>
+                <option value="jbog_l10">Jbog L10</option>
+                <option value="teton3pds_rack_l11">Teton3pds L11</option>
+                <option value="cm_sw_l10">CM SW L10</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="dashMetricFilter">Graph Metric</label>
+              <select id="dashMetricFilter">
+                <option value="input">Total Input</option>
+                <option value="both">Input vs Output</option>
+                <option value="output">Total Output</option>
+              </select>
+            </div>
+            <div class="filter-actions">
+              <button type="button" class="btn btn-ghost btn-sm" id="dashResetFiltersBtn">Reset Filters</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="dashPrintBtn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Print / PDF
+              </button>
+            </div>
+          </div>
+
+          <!-- 4 AWS Projects + Combined Summary Stat Cards -->
+          <div class="stats-grid" id="dashboardStats"></div>
+
+          <!-- Full-Width AWS 4-Project Graph (Friday to Thursday) -->
+          <article class="card chart-card">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title" id="dashMainGraphTitle">AWS Projects Summary Graph — Headnode L10, Jbog L10, Teton3pds L11 &amp; CM SW L10</h2>
+                <p class="card-desc">Friday to Thursday daily totals across all 4 AWS projects. Hover any bar to read its comment.</p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill pill-primary" id="dashGraphTotalBadge">Total Input: 0</span>
+                <div class="segmented" role="group" aria-label="Dashboard chart metric">
+                  <button type="button" class="seg-btn active" data-dash-mode="input">Total Input</button>
+                  <button type="button" class="seg-btn" data-dash-mode="both">Input vs Output</button>
+                  <button type="button" class="seg-btn" data-dash-mode="output">Total Output</button>
+                </div>
+              </div>
+            </div>
+            <div class="chart-stage aws-chart-stage" id="chartBarContainer"></div>
+          </article>
+
+          <!-- Charts Row 2: Project Comments (Issues / Highlights / Updates) & Mon–Sun Target Trend -->
+          <div class="charts-grid-2-asymmetric">
+            <article class="card project-notes-card" id="dashProjectNotesCard">
+              <div class="card-header wrap">
+                <div>
+                  <h2 class="card-title" id="dashNotesTitle">Project Comments — Issues, Highlights &amp; Updates</h2>
+                  <p class="card-desc">Add issues, highlights, or updates for Headnode L10, Jbog L10, Teton3pds L11 &amp; CM SW L10</p>
+                </div>
+                <span class="pill pill-info" id="dashNotesCountBadge">0 Comments</span>
+              </div>
+
+              <form id="dashProjectNoteForm" class="project-note-form" novalidate>
+                <input type="hidden" id="dashNoteEditId" value="" />
+                <div class="project-note-form-row">
+                  <select id="dashNoteProjectSelect" aria-label="Select AWS Project">
+                    <option value="headnode_l10">Headnode L10</option>
+                    <option value="jbog_l10">Jbog L10</option>
+                    <option value="teton3pds_rack_l11">Teton3pds L11</option>
+                    <option value="cm_sw_l10">CM SW L10</option>
+                  </select>
+                  <select id="dashNoteTypeSelect" aria-label="Comment Category">
+                    <option value="Issue">Issue</option>
+                    <option value="Highlight">Highlight</option>
+                    <option value="Update" selected>Update</option>
+                  </select>
+                </div>
+                <textarea id="dashNoteTextInput" rows="2" placeholder="Enter details for any issue, highlight, or project update…" required></textarea>
+                <div class="project-note-form-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" id="dashNoteCancelEditBtn" hidden>Cancel Edit</button>
+                  <button type="submit" class="btn btn-primary btn-sm" id="dashNoteSubmitBtn">+ Add Comment</button>
+                </div>
+              </form>
+
+              <div class="project-notes-list" id="dashProjectNotesList"></div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card-header wrap">
+                <div>
+                  <h2 class="card-title" id="dashTrendTitle">Daily Input &amp; Output Trend (Monday – Sunday)</h2>
+                  <p class="card-desc" id="dashTrendSubtitle">Monday through Sunday Input &amp; Output with daily Target Lines per project</p>
+                </div>
+                <span class="pill pill-info" id="trendBadge">Target In: 0 · Out: 0</span>
+              </div>
+              <div class="dash-trend-toolbar">
+                <div class="dash-trend-cal">
+                  <label for="dashTrendDateInput">Mon–Sun Date:</label>
+                  <input type="date" id="dashTrendDateInput" />
+                </div>
+                <div class="dash-target-inputs" id="dashTargetInputsGroup">
+                  <label class="dash-target-field">
+                    <span>Target Input:</span>
+                    <input type="number" id="dashTargetInputVal" min="0" step="any" placeholder="0" />
+                  </label>
+                  <label class="dash-target-field">
+                    <span>Target Output:</span>
+                    <input type="number" id="dashTargetOutputVal" min="0" step="any" placeholder="0" />
+                  </label>
+                </div>
+                <div class="segmented" role="group" aria-label="Trend line series">
+                  <button type="button" class="seg-btn active" data-dash-trend-mode="both">In &amp; Out</button>
+                  <button type="button" class="seg-btn" data-dash-trend-mode="input">Input</button>
+                  <button type="button" class="seg-btn" data-dash-trend-mode="output">Output</button>
+                </div>
+              </div>
+              <div class="chart-stage" id="chartTrendContainer"></div>
+            </article>
+          </div>
+
+          <!-- AWS 4-Project Summary Ranking -->
+          <article class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">AWS Project Performance Breakdown</h2>
+                <p class="card-desc">Weekly totals for Headnode L10, Jbog L10, Teton3pds L11, and CM SW L10</p>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="viewAllEmployeesBtn" data-perm="awsProject">Open AWS Project →</button>
+            </div>
+            <div class="leaderboard-list" id="dashboardLeaderboard"></div>
+          </article>
+        </section>
+
+        <!-- ==================== VIEW 2: ACCOUNT PROFILE ==================== -->
+        <section class="view" id="view-employees" aria-label="Account Profile">
+          <!-- Profiles Directory Sub-View -->
+          <div id="employeeDirectoryPanel">
+            <!-- Signed-in User Account Card + Change Password (Always visible to both Standard Users & Admin) -->
+            <div class="my-account-layout" id="myAccountPanel">
+              <article class="card" id="myAccountDetailsCard"></article>
+
+              <article class="card">
+                <div class="card-header">
+                  <div>
+                    <h2 class="card-title">Change Password</h2>
+                    <p class="card-desc">Update the login password for your account.</p>
+                  </div>
+                </div>
+                <form id="changePasswordForm" class="form-grid" novalidate>
+                  <div class="field span-2">
+                    <label for="cpCurrent">Current Password <span class="req">*</span></label>
+                    <div class="pwd-input-wrap">
+                      <input type="password" id="cpCurrent" autocomplete="current-password" placeholder="Enter current password" required />
+                      <button type="button" class="pwd-eye-btn" data-toggle-pwd="cpCurrent" aria-label="Show or hide current password">Show</button>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label for="cpNew">New Password <span class="req">*</span></label>
+                    <input type="password" id="cpNew" autocomplete="new-password" placeholder="Min 4 characters" required />
+                  </div>
+                  <div class="field">
+                    <label for="cpConfirm">Confirm New Password <span class="req">*</span></label>
+                    <input type="password" id="cpConfirm" autocomplete="new-password" placeholder="Re-enter new password" required />
+                  </div>
+                  <div class="form-footer span-2">
+                    <button type="submit" class="btn btn-primary">Update Password</button>
+                  </div>
+                </form>
+              </article>
+            </div>
+
+            <!-- Admin Control Center: View All User Accounts, Passwords & Access Permissions -->
+            <div id="adminAccountsSection" data-admin-only="true">
+              <!-- Live Online Users Monitor (Admin Only) -->
+              <article class="card admin-online-card" id="adminOnlineUsersCard">
+                <div class="card-header">
+                  <div>
+                    <h2 class="card-title">Online Users Now</h2>
+                    <p class="card-desc">Live list of user names currently signed in across your local network (updates automatically).</p>
+                  </div>
+                  <div class="inline-controls">
+                    <span class="pill pill-success online-count-pill" id="adminOnlineCountBadge">
+                      <span class="online-pulse-dot" aria-hidden="true"></span>
+                      <span>0 Online</span>
+                    </span>
+                    <button type="button" class="btn btn-ghost btn-sm" id="adminRefreshOnlineBtn">Refresh</button>
+                  </div>
+                </div>
+                <div class="online-users-list" id="adminOnlineUsersList"></div>
+              </article>
+
+              <!-- Admin Control: Sidebar Menu Order (Up & Down) -->
+              <article class="card admin-menu-order-card" id="adminMenuOrderCard">
+                <div class="card-header wrap">
+                  <div>
+                    <h2 class="card-title">Sidebar Menu Order (Up / Down)</h2>
+                    <p class="card-desc">Rearrange the left sidebar menu order for all users. Changes save automatically and sync across LAN.</p>
+                  </div>
+                  <div class="inline-controls">
+                    <span class="pill pill-primary">Admin Only</span>
+                    <button type="button" class="btn btn-ghost btn-sm" id="adminResetMenuOrderBtn">Reset Default</button>
+                  </div>
+                </div>
+                <div class="menu-order-list" id="adminMenuOrderList"></div>
+              </article>
+
+              <div class="admin-section-header">
+                <div>
+                  <h2 class="card-title">Admin Control — All User Accounts &amp; Access Permissions</h2>
+                  <p class="card-desc">View every user's Name, Account ID, and Password, and toggle access to Dashboard, Reports, and AWS settings.</p>
+                </div>
+                <span class="pill pill-primary">Admin Only</span>
+              </div>
+
+              <div class="filter-bar card" style="margin-bottom:16px">
+                <div class="filter-group grow">
+                  <label for="empSearchInput">Search Accounts</label>
+                  <input type="search" id="empSearchInput" placeholder="Search by name, Account ID, role, or email…" />
+                </div>
+                <div class="filter-group">
+                  <label for="empDeptFilter">Department</label>
+                  <select id="empDeptFilter"></select>
+                </div>
+                <div class="filter-group">
+                  <label for="empStatusFilter">Status</label>
+                  <select id="empStatusFilter">
+                    <option value="all">All Statuses</option>
+                    <option value="Active">Active</option>
+                    <option value="On Leave">On Leave</option>
+                    <option value="Inactive">Inactive</option>
+                  </select>
+                </div>
+                <div class="filter-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="dirAddEmployeeBtn">+ Create Account</button>
+                </div>
+              </div>
+
+              <div class="employee-grid" id="employeeCardsGrid"></div>
+            </div>
+          </div>
+
+          <!-- Single Employee Profile Detail View -->
+          <div id="employeeDetailPanel" hidden>
+            <div class="detail-topbar">
+              <button type="button" class="btn btn-ghost" id="backToDirectoryBtn">
+                ← Back to All Profiles
+              </button>
+              <div class="detail-actions">
+                <button type="button" class="btn btn-secondary" id="profileEditBtn">Edit Profile</button>
+                <button type="button" class="btn btn-secondary" id="profileExportCsvBtn">Export CSV</button>
+                <button type="button" class="btn btn-danger-ghost" id="profileDeleteBtn">Delete</button>
+              </div>
+            </div>
+
+            <div class="profile-hero card" id="profileHeroCard"></div>
+
+            <div class="stats-grid" id="profileStatsGrid"></div>
+
+            <div class="charts-grid-2">
+              <article class="card chart-card">
+                <div class="card-header">
+                  <div>
+                    <h2 class="card-title">Attainment by Category</h2>
+                    <p class="card-desc">Personal target achievement across metric categories</p>
+                  </div>
+                </div>
+                <div class="chart-stage" id="profileCategoryChart"></div>
+              </article>
+
+              <article class="card chart-card">
+                <div class="card-header">
+                  <div>
+                    <h2 class="card-title">Personal Performance Trend</h2>
+                    <p class="card-desc">Chronological attainment percentage for logged entries</p>
+                  </div>
+                </div>
+                <div class="chart-stage" id="profileTrendChart"></div>
+              </article>
+            </div>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Recorded History</h2>
+                  <p class="card-desc">All performance entries logged under this account profile</p>
+                </div>
+                <div class="inline-controls">
+                  <select id="profileHistoryCategoryFilter" aria-label="Filter account records by category"></select>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Category</th>
+                      <th class="num">Actual</th>
+                      <th class="num">Target</th>
+                      <th class="num">Attainment</th>
+                      <th>Status</th>
+                      <th>Notes</th>
+                      <th class="actions-col">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="profileHistoryBody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ==================== VIEW 3: RECORD DATA ==================== -->
+        <section class="view" id="view-record" aria-label="Record Data">
+          <div class="record-layout">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Log Performance Metric</h2>
+                  <p class="card-desc">Record sales, deals, scores, or custom targets directly to an account profile.</p>
+                </div>
+              </div>
+
+              <form id="inlineRecordForm" class="form-grid" novalidate>
+                <div class="field span-2">
+                  <label for="recEmployee">Account Profile <span class="req">*</span></label>
+                  <select id="recEmployee" name="employeeId" required></select>
+                </div>
+
+                <div class="field">
+                  <label for="recCategory">Metric Category <span class="req">*</span></label>
+                  <select id="recCategory" name="category" required></select>
+                </div>
+
+                <div class="field">
+                  <label for="recDate">Record Date <span class="req">*</span></label>
+                  <input type="date" id="recDate" name="date" required />
+                </div>
+
+                <div class="field" id="recCustomNameWrap" hidden>
+                  <label for="recCustomName">Custom Metric Name <span class="req">*</span></label>
+                  <input type="text" id="recCustomName" name="customName" placeholder="e.g., Upsell Conversion Rate" />
+                </div>
+
+                <div class="field">
+                  <label for="recActual">Actual Value <span class="req">*</span></label>
+                  <div class="input-with-unit">
+                    <input type="number" id="recActual" name="actual" step="any" min="0" placeholder="0" required />
+                    <span class="unit-tag" id="recUnitDisplay">$</span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="recTarget">Target Value <span class="req">*</span></label>
+                  <div class="input-with-unit">
+                    <input type="number" id="recTarget" name="target" step="any" min="0.01" placeholder="0" required />
+                    <span class="unit-tag" id="recTargetUnitDisplay">$</span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="recUnit">Unit</label>
+                  <input type="text" id="recUnit" name="unit" placeholder="$, %, deals, pts" maxlength="16" />
+                </div>
+
+                <div class="field">
+                  <label for="recPeriod">Reporting Period</label>
+                  <input type="text" id="recPeriod" name="period" placeholder="e.g., Nov 2026 or Q4 2026" maxlength="32" />
+                </div>
+
+                <!-- Live Attainment Preview -->
+                <div class="field span-2">
+                  <div class="attainment-preview" id="inlineAttainmentPreview">
+                    <div>
+                      <div class="preview-label">Live Target Attainment Preview</div>
+                      <div class="preview-sub">Enter actual &amp; target values to calculate attainment automatically</div>
+                    </div>
+                    <div class="preview-value">—</div>
+                  </div>
+                </div>
+
+                <div class="field span-2">
+                  <label for="recNotes">Notes / Context</label>
+                  <textarea id="recNotes" name="notes" rows="3" placeholder="Add deal highlights, audit feedback, blockers, or context…"></textarea>
+                </div>
+
+                <div class="form-footer span-2">
+                  <button type="reset" class="btn btn-ghost">Clear Form</button>
+                  <button type="submit" class="btn btn-primary">Save Record</button>
+                </div>
+              </form>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Recent Entries</h2>
+                  <p class="card-desc">Latest recorded metrics across all profiles</p>
+                </div>
+                <span class="pill pill-neutral" id="recentCountBadge">0 total</span>
+              </div>
+              <div class="recent-list" id="recentRecordsList"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ==================== VIEW 4: DATA REPORTS ==================== -->
+        <section class="view" id="view-reports" aria-label="Data Reports">
+          <div class="filter-bar card">
+            <div class="filter-group grow">
+              <label for="repSearchInput">Search Records</label>
+              <input type="search" id="repSearchInput" placeholder="Search employee, metric, period, or notes…" />
+            </div>
+            <div class="filter-group">
+              <label for="repEmployeeFilter">Employee</label>
+              <select id="repEmployeeFilter"></select>
+            </div>
+            <div class="filter-group">
+              <label for="repCategoryFilter">Metric Category</label>
+              <select id="repCategoryFilter"></select>
+            </div>
+            <div class="filter-group">
+              <label for="repStatusFilter">Performance Tier</label>
+              <select id="repStatusFilter">
+                <option value="all">All Tiers</option>
+                <option value="exceeding">Exceeding (≥100%)</option>
+                <option value="ontrack">On Track (80–99%)</option>
+                <option value="below">Needs Attention (&lt;80%)</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="repDateFrom">From</label>
+              <input type="date" id="repDateFrom" />
+            </div>
+            <div class="filter-group">
+              <label for="repDateTo">To</label>
+              <input type="date" id="repDateTo" />
+            </div>
+          </div>
+
+          <!-- Report Summary Strip -->
+          <div class="report-totals-strip" id="reportTotalsStrip"></div>
+
+          <!-- Report Table Card -->
+          <article class="card">
+            <div class="card-header wrap">
+              <div class="segmented" role="group" aria-label="Report view mode">
+                <button type="button" class="seg-btn active" data-report-mode="detailed">Detailed Records</button>
+                <button type="button" class="seg-btn" data-report-mode="rollup">Employee Summary Rollup</button>
+              </div>
+              <div class="inline-controls">
+                <button type="button" class="btn btn-ghost btn-sm" id="repClearFiltersBtn">Clear Filters</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="repExportCsvBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Export CSV
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="repPrintBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                  Print / PDF
+                </button>
+              </div>
+            </div>
+
+            <!-- Detailed Records Table -->
+            <div class="table-wrap" id="detailedReportWrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th class="sortable" data-sort="date">Date</th>
+                    <th class="sortable" data-sort="employee">Employee</th>
+                    <th class="sortable" data-sort="department">Department</th>
+                    <th class="sortable" data-sort="category">Metric</th>
+                    <th class="sortable num" data-sort="actual">Actual</th>
+                    <th class="sortable num" data-sort="target">Target</th>
+                    <th class="sortable num" data-sort="attainment">Attainment</th>
+                    <th>Tier</th>
+                    <th>Notes</th>
+                    <th class="actions-col">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="detailedReportBody"></tbody>
+              </table>
+            </div>
+
+            <!-- Employee Rollup Table -->
+            <div class="table-wrap" id="rollupReportWrap" hidden>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Employee</th>
+                    <th>Department</th>
+                    <th>Role</th>
+                    <th class="num">Entries</th>
+                    <th class="num">Total Sales</th>
+                    <th class="num">Avg Quality / Score</th>
+                    <th class="num">Avg Attainment</th>
+                    <th class="num">On-Target Rate</th>
+                    <th>Overall Tier</th>
+                  </tr>
+                </thead>
+                <tbody id="rollupReportBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ==================== VIEW 5: AWS PROJECT (FRI–THU INPUT & OUTPUT) ==================== -->
+        <section class="view" id="view-aws-project" aria-label="AWS Project Weekly Input and Output">
+          <!-- Week & Date Navigation Bar -->
+          <div class="filter-bar card aws-week-bar">
+            <div class="aws-week-nav">
+              <button type="button" class="btn btn-secondary btn-sm" id="awsPrevWeekBtn">← Prev Fri–Thu</button>
+              <div class="filter-group" style="min-width:210px">
+                <label for="awsWeekSelect">Weekly Cycle (Friday – Thursday)</label>
+                <select id="awsWeekSelect"></select>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="awsNextWeekBtn">Next Fri–Thu →</button>
+              <div class="filter-group" style="min-width:155px">
+                <label for="awsJumpDateInput">Track / Jump to Date</label>
+                <input type="date" id="awsJumpDateInput" />
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="awsCurrentWeekBtn">Today</button>
+            </div>
+            <div class="filter-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="awsExportCsvBtn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Export Week CSV
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" id="awsPrintBtn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Print / PDF
+              </button>
+            </div>
+          </div>
+
+          <!-- AWS Project Selector Bar (4 Projects + Combined) -->
+          <div class="aws-project-bar card" role="tablist" aria-label="AWS Project filter" id="awsProjectTabsBar">
+            <button type="button" class="aws-proj-tab active" data-aws-project="all" role="tab" aria-selected="true">
+              <span class="proj-dot" style="background:linear-gradient(135deg,#6366f1,#0ea5e9,#f59e0b,#ec4899)"></span>
+              <span>All Projects (4)</span>
+            </button>
+            <button type="button" class="aws-proj-tab" data-aws-project="headnode_l10" role="tab" aria-selected="false">
+              <span class="proj-dot" style="background:#6366f1"></span>
+              <span>Headnode L10</span>
+            </button>
+            <button type="button" class="aws-proj-tab" data-aws-project="jbog_l10" role="tab" aria-selected="false">
+              <span class="proj-dot" style="background:#0ea5e9"></span>
+              <span>Jbog L10</span>
+            </button>
+            <button type="button" class="aws-proj-tab" data-aws-project="teton3pds_rack_l11" role="tab" aria-selected="false">
+              <span class="proj-dot" style="background:#f59e0b"></span>
+              <span>Teton3pds Rack L11</span>
+            </button>
+            <button type="button" class="aws-proj-tab" data-aws-project="cm_sw_l10" role="tab" aria-selected="false">
+              <span class="proj-dot" style="background:#ec4899"></span>
+              <span>CM SW L10</span>
+            </button>
+          </div>
+
+          <!-- 1-Month Auto-Clear Retention Status Bar -->
+          <div class="aws-retention-bar card" id="awsRetentionBanner">
+            <div class="aws-retention-info">
+              <span class="pill pill-warning" id="awsRetentionStatusPill">1-Month Auto-Clear Active</span>
+              <span class="aws-retention-text" id="awsRetentionText">Data older than 30 days is automatically cleared every 1 month.</span>
+            </div>
+            <div class="inline-controls">
+              <label class="checkbox-row" style="font-size:12.5px">
+                <input type="checkbox" id="awsAutoClearToggle" checked />
+                <span>Auto-clear every 1 month</span>
+              </label>
+              <button type="button" class="btn btn-danger-ghost btn-sm" id="awsClearNowBtn">Clear AWS Data Now</button>
+            </div>
+          </div>
+
+          <!-- AWS Summary Stats -->
+          <div class="stats-grid" id="awsStatsGrid"></div>
+
+          <!-- AWS Friday-to-Thursday Graph -->
+          <article class="card chart-card">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title" id="awsGraphTitle">AWS Project — Total Input Graph (Friday to Thursday)</h2>
+                <p class="card-desc">Daily totals from Friday, Sat, Sun, Monday, Tues, Wed, and Thursday. Hover over any bar to read its comment.</p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill pill-primary" id="awsChartTotalBadge">Total Input: 0</span>
+                <div class="segmented" role="group" aria-label="AWS chart series">
+                  <button type="button" class="seg-btn active" data-aws-chart-mode="input">Total Input</button>
+                  <button type="button" class="seg-btn" data-aws-chart-mode="both">Input vs Output</button>
+                  <button type="button" class="seg-btn" data-aws-chart-mode="output">Total Output</button>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="awsGraphSettingsBtn" title="Edit Friday–Thursday Input & Output data and graph settings">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg>
+                  Graph Settings
+                </button>
+              </div>
+            </div>
+            <div class="chart-stage aws-chart-stage" id="awsWeeklyChartContainer"></div>
+          </article>
+
+          <!-- NEW: AWS Monday-to-Sunday Graph with Selective Calendar Date -->
+          <article class="card chart-card" id="awsMonSunCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title" id="awsMonSunGraphTitle">AWS Project — Total Input &amp; Output Graph (Monday to Sunday)</h2>
+                <p class="card-desc" id="awsMonSunRangeSubtitle">Select any date from the calendar to view Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, and Sunday totals.</p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill pill-primary" id="awsMonSunTotalBadge">Total Input: 0</span>
+                <div class="segmented" role="group" aria-label="Monday to Sunday chart series">
+                  <button type="button" class="seg-btn active" data-aws-monsun-mode="input">Total Input</button>
+                  <button type="button" class="seg-btn" data-aws-monsun-mode="both">Input vs Output</button>
+                  <button type="button" class="seg-btn" data-aws-monsun-mode="output">Total Output</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="aws-monsun-toolbar">
+              <div class="aws-monsun-cal-group">
+                <button type="button" class="btn btn-secondary btn-sm" id="awsMonSunPrevBtn">← Prev Mon–Sun</button>
+                <div class="aws-monsun-date-field">
+                  <label for="awsMonSunDateInput">Calendar Date:</label>
+                  <input type="date" id="awsMonSunDateInput" />
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="awsMonSunNextBtn">Next Mon–Sun →</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="awsMonSunTodayBtn">This Week</button>
+              </div>
+              <span class="pill pill-info" id="awsMonSunWeekRangePill">Mon – Sun</span>
+            </div>
+
+            <div class="chart-stage aws-chart-stage" id="awsMonSunChartContainer"></div>
+          </article>
+
+          <!-- AWS Daily Breakdown Table + Daily Totals & Testing Status Panel -->
+          <div class="aws-content-layout">
+            <article class="card">
+              <div class="card-header wrap">
+                <div>
+                  <h2 class="card-title">Friday – Thursday Daily Data Input &amp; Output</h2>
+                  <p class="card-desc">Hover your mouse over any <strong>Input</strong> or <strong>Output</strong> number to view its comment.</p>
+                </div>
+                <span class="pill pill-info" id="awsHoverHintPill">Hover numbers for comments</span>
+              </div>
+
+              <div class="table-wrap">
+                <table class="data-table aws-table">
+                  <thead>
+                    <tr>
+                      <th>Day (Fri → Thu)</th>
+                      <th class="num">Total Input</th>
+                      <th class="num">Total Output</th>
+                      <th class="num">Output %</th>
+                      <th class="actions-col">Settings</th>
+                    </tr>
+                  </thead>
+                  <tbody id="awsTableBody"></tbody>
+                  <tfoot id="awsTableFoot"></tfoot>
+                </table>
+              </div>
+            </article>
+
+            <article class="card" id="awsSummaryStatusCard">
+              <div class="card-header wrap">
+                <div>
+                  <h2 class="card-title" id="awsSummaryStatusHeading">Total Input, Output &amp; Status Summary</h2>
+                  <p class="card-desc">Daily totals (Friday, Sunday, Monday, Tuesday, Wednesday, Sat &amp; Thu) plus Current Testing, Pending WT, and RN / Fail.</p>
+                </div>
+                <div class="aws-status-date-wrap">
+                  <label for="awsStatusDateInput">Status Date:</label>
+                  <input type="date" id="awsStatusDateInput" />
+                </div>
+              </div>
+
+              <div class="aws-day-totals-section">
+                <div class="aws-day-totals-header">
+                  <span class="aws-day-totals-title input-tone">Total Input (Fri · Sun · Mon · Tue · Wed · Sat · Thu)</span>
+                  <span class="pill pill-primary" id="awsSummaryTotalInputPill">Total: 0</span>
+                </div>
+                <div class="aws-day-totals-grid" id="awsDayInputTotalsGrid"></div>
+              </div>
+
+              <div class="aws-day-totals-section">
+                <div class="aws-day-totals-header">
+                  <span class="aws-day-totals-title output-tone">Total Output (Fri · Sun · Mon · Tue · Wed · Sat · Thu)</span>
+                  <span class="pill pill-success" id="awsSummaryTotalOutputPill">Total: 0</span>
+                </div>
+                <div class="aws-day-totals-grid" id="awsDayOutputTotalsGrid"></div>
+              </div>
+
+              <div class="aws-day-totals-section">
+                <div class="aws-day-totals-header">
+                  <span class="aws-day-totals-title">Testing &amp; Issue Status (Synced with Daily Report AWS)</span>
+                </div>
+                <div id="awsTestingStatusSummaryBox"></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- AWS Saved Date History Tracker (Last 1 Month / 30 Days) -->
+          <article class="card">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title">Saved Date History — Track Previous AWS Data</h2>
+                <p class="card-desc">Every entry saved by date is tracked below for 1 month (30 days). Hover numbers for comments or click <strong>Load Date</strong> to view its Fri–Thu graph.</p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill pill-neutral" id="awsHistCountBadge">0 saved entries</span>
+                <button type="button" class="btn btn-secondary btn-sm" id="awsHistExportCsvBtn">Export History CSV</button>
+              </div>
+            </div>
+
+            <div class="aws-hist-filters">
+              <input type="search" id="awsHistSearchInput" placeholder="Search comments, project, or date…" />
+              <select id="awsHistProjectFilter" aria-label="Filter history by AWS project">
+                <option value="all">All 4 Projects</option>
+                <option value="headnode_l10">Headnode L10</option>
+                <option value="jbog_l10">Jbog L10</option>
+                <option value="teton3pds_rack_l11">Teton3pds Rack L11</option>
+                <option value="cm_sw_l10">CM SW L10</option>
+              </select>
+              <input type="date" id="awsHistDateFilter" aria-label="Filter by exact saved date" />
+              <button type="button" class="btn btn-ghost btn-sm" id="awsHistClearFilterBtn">All Saved Dates</button>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Date Saved</th>
+                    <th>AWS Project</th>
+                    <th class="num">Total Input</th>
+                    <th class="num">Total Output</th>
+                    <th class="num">Output %</th>
+                    <th>Auto-Clear In</th>
+                    <th class="actions-col">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="awsHistoryBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ==================== VIEW 6: DAILY REPORT AWS ==================== -->
+        <section class="view" id="view-daily-report-aws" aria-label="Daily Report AWS">
+          <!-- Date & Export Controls -->
+          <div class="filter-bar card aws-week-bar">
+            <div class="aws-week-nav">
+              <button type="button" class="btn btn-secondary btn-sm" id="dailyAwsPrevDayBtn">← Prev Day</button>
+              <div class="filter-group" style="min-width:170px">
+                <label for="dailyAwsDateInput">Report Date</label>
+                <input type="date" id="dailyAwsDateInput" />
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="dailyAwsNextDayBtn">Next Day →</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="dailyAwsTodayBtn">Today</button>
+            </div>
+            <div class="daily-shift-switcher" id="dailyAwsShiftSwitcher" role="group" aria-label="Daily Report Shift">
+              <button type="button" class="daily-shift-btn active" data-daily-shift="day" aria-pressed="true">
+                <span class="shift-icon" aria-hidden="true">☀</span>
+                <span class="shift-name">Day Shift</span>
+                <span class="shift-time">8:00 AM – 8:00 PM</span>
+              </button>
+              <button type="button" class="daily-shift-btn" data-daily-shift="night" aria-pressed="false">
+                <span class="shift-icon" aria-hidden="true">🌙</span>
+                <span class="shift-name">Night Shift</span>
+                <span class="shift-time">8:00 PM – 8:00 AM</span>
+              </button>
+            </div>
+            <div class="filter-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="dailyAwsGoEmailBtn" title="Generate ready-to-paste Shift Report Email from this date &amp; shift">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                Generate Email
+              </button>
+              <button type="button" class="btn btn-ghost btn-sm" id="dailyAwsResetDayBtn" title="Reset this date back to default TETON3PDS & Non-TETON values">Reset Defaults</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="dailyAwsCopyBtn" title="Copy tab-separated table for Excel, Email, or Teams">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Copy Table
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" id="dailyAwsExportCsvBtn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Export CSV
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" id="dailyAwsPrintBtn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Print / PDF
+              </button>
+            </div>
+          </div>
+
+          <!-- Live Summary Strip -->
+          <div class="report-totals-strip" id="dailyAwsSummaryGrid"></div>
+
+          <!-- Spreadsheet Table Card (Matches TETON3PDS / Non-TETON Layout) -->
+          <article class="card daily-aws-sheet-card">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title" id="dailyAwsSheetTitle">Daily Report AWS — TETON3PDS &amp; Non-TETON</h2>
+                <p class="card-desc">Click any <strong>Capacity</strong>, <strong>Plan</strong>, or <strong>Actual</strong> cell to edit directly. <strong>GAP</strong> and <strong>Percentage</strong> calculate automatically.</p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill daily-shift-pill is-day" id="dailyAwsShiftBadge">☀ DAY SHIFT · 8:00 AM – 8:00 PM</span>
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="dailyAwsClearActualBtn" title="Clear all Actual input numbers for this shift (keeps Capacity &amp; Plan)">Clear Actual</button>
+                <span class="pill pill-info" id="dailyAwsSavedBadge">Auto-saved</span>
+              </div>
+            </div>
+
+            <div class="daily-aws-table-wrap">
+              <table class="daily-aws-sheet" id="dailyAwsTable" aria-label="Daily Report AWS Capacity Plan Actual GAP Percentage">
+                <thead>
+                  <tr>
+                    <th class="col-teton-hdr">TETON3PDS</th>
+                    <th class="col-cap-hdr">Capacity</th>
+                    <th class="col-plan-hdr">Plan</th>
+                    <th class="col-actual-hdr">Actual</th>
+                    <th class="col-gap-hdr">GAP</th>
+                    <th class="col-pct-hdr">Percentage</th>
+                    <th class="col-row-act actions-col" aria-label="Row actions"></th>
+                  </tr>
+                </thead>
+                <tbody id="dailyAwsSheetBody"></tbody>
+              </table>
+            </div>
+
+            <!-- Add Custom Item Row Form -->
+            <form id="dailyAwsAddRowForm" class="daily-aws-add-bar" novalidate>
+              <select id="dailyAwsAddSection" aria-label="Section">
+                <option value="tetonRows">Add to TETON3PDS</option>
+                <option value="nonTetonRows">Add to Non-TETON</option>
+              </select>
+              <input type="text" id="dailyAwsAddName" placeholder="New item name (e.g., Teto4 L11)" required />
+              <input type="number" id="dailyAwsAddCapacity" min="0" step="any" placeholder="Capacity" />
+              <input type="number" id="dailyAwsAddPlan" min="0" step="any" placeholder="Plan" />
+              <button type="submit" class="btn btn-primary btn-sm">+ Add Row</button>
+            </form>
+          </article>
+
+          <!-- Testing & Pending Status Sheet (Below Daily Report AWS & Above Gen 6 Hourly Shift Report) -->
+          <article class="card daily-aws-sheet-card" id="testingStatusCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title">Testing &amp; Pending Status — TETON3PDS &amp; Non-TETON</h2>
+                <p class="card-desc">Click any cell to update <strong>Capacity</strong>, <strong>Current Testing</strong>, <strong>Pending Retest</strong>, <strong>Pending POT / WT</strong>, or <strong>RN / Failed blade</strong>.</p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill daily-shift-pill is-day" id="testingStatusShiftBadge">☀ DAY SHIFT · 8:00 AM – 8:00 PM</span>
+                <span class="pill pill-info" id="testingStatusTotalsBadge">Testing: 0 · Pending: 0</span>
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="tsClearValuesBtn" title="Clear Current Testing, Pending Retest, Pending POT / WT, and RN / Failed blade (keeps Capacity)">Clear Values</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="tsResetBtn">Reset Defaults</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="tsCopyBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copy Table
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="tsExportCsvBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Export CSV
+                </button>
+              </div>
+            </div>
+
+            <div class="daily-aws-table-wrap">
+              <table class="daily-aws-sheet" id="testingStatusTable" aria-label="Testing and Pending Status Sheet">
+                <thead>
+                  <tr>
+                    <th class="col-teton-hdr">TETON3PDS</th>
+                    <th class="col-cap-hdr">Capacity</th>
+                    <th class="col-plan-hdr">Current Testing</th>
+                    <th class="col-actual-hdr">Pending Retest</th>
+                    <th class="col-gap-hdr">Pending POT / WT</th>
+                    <th class="col-pct-hdr">RN / Failed blade</th>
+                    <th class="col-row-act actions-col" aria-label="Row actions"></th>
+                  </tr>
+                </thead>
+                <tbody id="testingStatusSheetBody"></tbody>
+              </table>
+            </div>
+
+            <form id="tsAddRowForm" class="daily-aws-add-bar" novalidate>
+              <select id="tsAddSection" aria-label="Section">
+                <option value="tetonRows">Add to TETON3PDS</option>
+                <option value="nonTetonRows">Add to Non-TETON</option>
+              </select>
+              <input type="text" id="tsAddName" placeholder="New item name" required />
+              <input type="number" id="tsAddCapacity" min="0" step="any" placeholder="Capacity" />
+              <input type="number" id="tsAddTesting" min="0" step="any" placeholder="Current Testing" />
+              <button type="submit" class="btn btn-primary btn-sm">+ Add Row</button>
+            </form>
+          </article>
+
+          <!-- Gen 6 Hourly Shift Report (Below Testing & Pending Status) -->
+          <article class="card daily-aws-sheet-card" id="gen6ReportCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title">Gen 6 — Hourly Shift Report</h2>
+                <p class="card-desc">Switch between <strong>DAY SHIFT</strong> / <strong>NIGHT SHIFT</strong> and choose Shift Team <strong>A</strong>, <strong>B</strong>, or <strong>C</strong>. Totals calculate automatically.</p>
+              </div>
+              <div class="inline-controls">
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="gen6ClearNumbersBtn" title="Clear all 12 yellow hourly input numbers for this shift">Clear Input Data</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="gen6CopyBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copy Gen 6
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="gen6ExportCsvBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Export CSV
+                </button>
+              </div>
+            </div>
+
+            <div class="daily-aws-table-wrap">
+              <table class="gen6-sheet" id="gen6Table" aria-label="Gen 6 Hourly Shift Report">
+                <thead>
+                  <tr>
+                    <th class="gen6-peach gen6-col-hour" id="gen6DateHeader">DATE CALENDAR TODAY</th>
+                    <th class="gen6-blue" colspan="2">Gen 6</th>
+                  </tr>
+                  <tr>
+                    <th class="gen6-peach gen6-shift-cell">
+                      <div class="gen6-shift-controls">
+                        <select id="gen6ShiftSelect" class="gen6-inline-select" aria-label="Select Day Shift or Night Shift">
+                          <option value="day">DAY SHIFT (8AM – 8PM)</option>
+                          <option value="night">NIGHT SHIFT (8PM – 8AM)</option>
+                        </select>
+                        <span class="gen6-colon">:</span>
+                        <select id="gen6TeamSelect" class="gen6-inline-select gen6-team-select" aria-label="Select Shift Group A, B, or C">
+                          <option value="A">A</option>
+                          <option value="B">B</option>
+                          <option value="C">C</option>
+                        </select>
+                      </div>
+                    </th>
+                    <th class="gen6-blue gen6-col-val">GEN6</th>
+                    <th class="gen6-peach gen6-col-rem">FAILURE ENCOUNTER / ISSUE</th>
+                  </tr>
+                  <tr>
+                    <th class="gen6-peach gen6-hour-sub">HOUR</th>
+                    <th class="gen6-ice">
+                      <input type="text" id="gen6PartNoInput" class="gen6-partno-input" value="B91.11X01.001N / B91.11X01.001P" aria-label="Gen 6 Part Number" />
+                    </th>
+                    <th class="gen6-ice">Remarks / Movement</th>
+                  </tr>
+                </thead>
+                <tbody id="gen6SheetBody"></tbody>
+                <tfoot>
+                  <tr class="gen6-total-row">
+                    <td class="gen6-total-label">TOTAL</td>
+                    <td class="gen6-total-val" id="gen6ShiftTotalCell">0</td>
+                    <td class="gen6-total-meta" id="gen6ShiftMetaCell">DAY SHIFT · Team A</td>
+                  </tr>
+                  <tr class="gen6-grand-row">
+                    <td class="gen6-grand-label">GRAND TOTAL</td>
+                    <td class="gen6-grand-val" id="gen6GrandTotalCell">0</td>
+                    <td class="gen6-grand-meta" id="gen6GrandMetaCell">Day: 0 · Night: 0</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </article>
+
+          <!-- BLOCKERS & ADO Input Card (Below Gen 6 Hourly Shift Report) -->
+          <article class="card daily-aws-sheet-card" id="dailyAwsBlockersCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title blockers-ado-title">BLOCKERS &amp; ADO</h2>
+                <p class="card-desc blockers-ado-subtitle"><em>Blocker | Escalation | ADO</em></p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill daily-shift-pill is-day" id="blockersAdoShiftBadge">☀ DAY SHIFT · 8:00 AM – 8:00 PM</span>
+                <label class="btn btn-secondary btn-sm file-trigger" title="Upload or attach screenshot images">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  + Add Image
+                  <input type="file" id="blockersAdoFileInput" accept="image/*" multiple hidden />
+                </label>
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="blockersAdoClearBtn" title="Clear Blockers &amp; ADO text and images for this shift">Clear</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="blockersAdoCopyBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copy Blockers &amp; ADO
+                </button>
+                <span class="pill pill-info">Auto-saved</span>
+              </div>
+            </div>
+
+            <div class="blockers-ado-body">
+              <div class="blockers-ado-editor-box" id="dailyAwsBlockersBox">
+                <textarea id="dailyAwsBlockersInput" class="blockers-ado-textarea" rows="8" placeholder="Enter Blockers, Escalations, ADO tickets, and issue updates here…&#10;Tip: Press Ctrl + V right inside this box to paste screenshots or images directly!&#10;Example:&#10;- Blocker: Waiting replacement part for Bay 10 RK-26&#10;- Escalation: Under HQ review (TCK-20261201-153)&#10;- ADO: #123456 — Pending customer feedback" aria-label="Blockers, Escalation, and ADO issue updates"></textarea>
+                <div class="blockers-ado-images" id="dailyAwsBlockersImages" hidden></div>
+              </div>
+              <div class="field-hint">Auto-saved per date &amp; shift and included automatically in <strong>Email Generate</strong>. Press <kbd>Ctrl</kbd> + <kbd>V</kbd> (or drag &amp; drop) inside the box to paste images, and <kbd>Shift</kbd> + <kbd>Enter</kbd> (or <kbd>Enter</kbd>) for a new line.</div>
+            </div>
+          </article>
+
+          <!-- GEN6 Rack Slot Map (Below BLOCKERS & ADO) -->
+          <article class="card daily-aws-sheet-card" id="gen6SlotMapCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title" id="gen6SlotMapTitle">GEN6 Rack Slot Map (400 Slots)</h2>
+                <p class="card-desc">Click any slot to select <strong>GEN6</strong> (Orange), <strong>Damage Pin</strong> (Red), <strong>Damage Rail</strong> (Light Red), <strong>100% failure NO DAMAGE</strong> (Yellow), or <strong>Under HQ</strong> (Light Blue). You can also <strong>Add</strong>, <strong>Edit</strong>, or <strong>Delete</strong> any RK column.</p>
+              </div>
+              <div class="inline-controls">
+                <button type="button" class="btn btn-ghost btn-sm" id="gen6MapAllGoodBtn" title="Set all slots to GEN6 (Good slot)">Set All GEN6</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="gen6MapResetBtn" title="Restore default 20-rack GEN6 slot map">Reset Default</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="gen6MapCopyBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copy Map
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="gen6MapExportCsvBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Export CSV
+                </button>
+              </div>
+            </div>
+
+            <!-- Live Slot Counters & Formula Strip -->
+            <div class="gen6-slot-summary-grid" id="gen6SlotSummaryGrid"></div>
+
+            <!-- Add New RK Column Form -->
+            <form id="gen6AddRackForm" class="gen6-add-rack-bar" novalidate>
+              <input type="text" id="gen6AddRackId" placeholder="New RK Name (e.g., RK-0427)" autocomplete="off" required />
+              <input type="text" id="gen6AddRackSerial" placeholder="Rack Serial No. (optional)" autocomplete="off" />
+              <button type="submit" class="btn btn-primary btn-sm">+ Add RK</button>
+            </form>
+
+            <!-- Interactive Racks × 20 U-Positions Matrix -->
+            <div class="gen6-slot-map-wrap" id="gen6SlotMapWrap">
+              <table class="gen6-slot-map-table" id="gen6SlotMapTable" aria-label="GEN6 Rack Slot Map">
+                <thead id="gen6SlotMapHead"></thead>
+                <tbody id="gen6SlotMapBody"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- HAND OVER TASK TO [DAY SHIFT / NIGHT SHIFT] Card (Below GEN6 Rack Slot Map) -->
+          <article class="card daily-aws-sheet-card" id="dailyAwsHandoverCard">
+            <div class="card-header wrap">
+              <div class="handover-title-row">
+                <h2 class="card-title handover-title">HAND OVER TASK TO</h2>
+                <select id="dailyAwsHandoverTargetSelect" class="handover-target-select" aria-label="Select handover target shift">
+                  <option value="DAY SHIFT">DAY SHIFT</option>
+                  <option value="NIGHT SHIFT">NIGHT SHIFT</option>
+                </select>
+              </div>
+              <div class="inline-controls">
+                <span class="pill daily-shift-pill is-day" id="handoverShiftBadge">☀ DAY SHIFT · 8:00 AM – 8:00 PM</span>
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="handoverClearBtn" title="Clear Hand Over Task list for this shift">Clear</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="handoverCopyBtn">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  Copy Handover
+                </button>
+                <span class="pill pill-info">Auto-saved</span>
+              </div>
+            </div>
+
+            <div class="handover-body">
+              <div class="handover-editor-box">
+                <div class="handover-toolbar" role="toolbar" aria-label="Handover list formatting">
+                  <button type="button" class="handover-tool-btn active" id="handoverAutoBulletBtn" aria-pressed="true" title="Automatically insert a bullet (•) when pressing Enter">
+                    • Auto Bullet: ON
+                  </button>
+                  <button type="button" class="handover-tool-btn" id="handoverMakeBulletsBtn" title="Convert all lines into a bullet list (•)">
+                    • Make Bullet List
+                  </button>
+                  <button type="button" class="handover-tool-btn" id="handoverMakeNumberedBtn" title="Convert all lines into a numbered list (1. 2. 3.)">
+                    1. Numbered List
+                  </button>
+                  <button type="button" class="handover-tool-btn" id="handoverRemoveBulletsBtn" title="Remove bullet or number prefixes from lines">
+                    Clear Bullets
+                  </button>
+                </div>
+                <textarea id="dailyAwsHandoverInput" class="handover-textarea" rows="8" placeholder="• Follow up Bay 10 RK-11 left CC replacement&#10;• Continue monitoring RK-0422 Under HQ slots&#10;• Retest pending CM SW blades after burn-in" aria-label="Hand Over Task list"></textarea>
+              </div>
+              <div class="field-hint">Auto-saved per date &amp; shift and included automatically in <strong>Email Generate</strong>. Press <kbd>Enter</kbd> (or <kbd>Shift</kbd> + <kbd>Enter</kbd>) to add the next bullet item.</div>
+            </div>
+          </article>
+        </section>
+
+        <!-- ==================== VIEW 7: TETON3PDS L11 (RACK TRACKER) ==================== -->
+        <section class="view" id="view-teton3pds-l11" aria-label="Teton3pds L11 Racks">
+          <div class="filter-bar card">
+            <div class="filter-group">
+              <label for="teton3BayFilter">Filter by Group / Test Bay</label>
+              <select id="teton3BayFilter">
+                <option value="all">All Groups (Test Bay 1 – Test Bay 11 + Pending WT)</option>
+                <option value="Bay 1">Test Bay 1</option>
+                <option value="Bay 2">Test Bay 2</option>
+                <option value="Bay 3">Test Bay 3</option>
+                <option value="Bay 4">Test Bay 4</option>
+                <option value="Bay 5">Test Bay 5</option>
+                <option value="Bay 6">Test Bay 6</option>
+                <option value="Bay 7">Test Bay 7</option>
+                <option value="Bay 8">Test Bay 8</option>
+                <option value="Bay 9">Test Bay 9</option>
+                <option value="Bay 10">Test Bay 10</option>
+                <option value="Bay 11">Test Bay 11</option>
+                <option value="Pending WT">Pending WT Rack (Not Yet Testing)</option>
+                <option value="unassigned">Other / Unassigned</option>
+              </select>
+            </div>
+
+            <div class="filter-group grow">
+              <label for="teton3SearchInput">Search Racks</label>
+              <input type="search" id="teton3SearchInput" placeholder="Search Rack Location (e.g., RK-0101), Serial No., Part No., Stage, or Remarks…" />
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="teton3AddInfoBtn">+ Add Information</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="teton3AddRowBtn">+ Add Row</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="teton3CopyBtn">Copy Table</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="teton3ExportCsvBtn">Export CSV</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="teton3PrintBtn">Print / PDF</button>
+              <button type="button" class="btn btn-danger-ghost btn-sm" id="teton3ClearAllBtn">Clear All</button>
+            </div>
+          </div>
+
+          <article class="card" id="teton3RacksCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title">Teton3pds L11 — Rack Tracking Sheet</h2>
+                <p class="card-desc">Click <strong>+ Add Information</strong> to add a rack, or use <strong>↑ / ↓</strong>, <strong>Color</strong>, and <strong>Edit / Del</strong> on any row.</p>
+              </div>
+              <div class="inline-controls">
+                <button type="button" class="btn btn-ghost btn-sm" id="teton3ExpandAllBtn" title="Maximize all bay groups">Maximize All</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="teton3CollapseAllBtn" title="Minimize all bay groups">Minimize All</button>
+                <span class="pill pill-info" id="teton3ActiveBadge">0 Active Racks · 14 Rows</span>
+              </div>
+            </div>
+
+            <div class="teton3-sheet-wrap">
+              <table class="teton3-sheet" id="teton3RacksTable">
+                <thead>
+                  <tr>
+                    <th colspan="8" class="teton3-banner">Teton3pds Racks</th>
+                  </tr>
+                  <tr>
+                    <th class="teton3-col-no">No.</th>
+                    <th class="teton3-col-bay">Test Bay</th>
+                    <th class="teton3-col-loc">Rack Location</th>
+                    <th class="teton3-col-sn">Rack Serial No.</th>
+                    <th class="teton3-col-pn">Rack Part No.</th>
+                    <th class="teton3-col-stage">Rack Stage</th>
+                    <th class="teton3-col-rem">Remarks / Issue / Follow blade / Rack</th>
+                    <th class="col-row-act teton3-col-act">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="teton3RacksBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ==================== VIEW 8: NON TETON RACK ==================== -->
+        <section class="view" id="view-non-teton-rack" aria-label="Non Teton Racks">
+          <div class="filter-bar card">
+            <div class="filter-group">
+              <label for="nonTetonBayFilter">Filter by Group / Test Bay</label>
+              <select id="nonTetonBayFilter">
+                <option value="all">All Groups (Test Bay 1 – Test Bay 11 + Pending WT)</option>
+                <option value="Bay 1">Test Bay 1</option>
+                <option value="Bay 2">Test Bay 2</option>
+                <option value="Bay 3">Test Bay 3</option>
+                <option value="Bay 4">Test Bay 4</option>
+                <option value="Bay 5">Test Bay 5</option>
+                <option value="Bay 6">Test Bay 6</option>
+                <option value="Bay 7">Test Bay 7</option>
+                <option value="Bay 8">Test Bay 8</option>
+                <option value="Bay 9">Test Bay 9</option>
+                <option value="Bay 10">Test Bay 10</option>
+                <option value="Bay 11">Test Bay 11</option>
+                <option value="Pending WT">Pending WT Rack (Not Yet Testing)</option>
+                <option value="unassigned">Other / Unassigned</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="nonTetonProjectFilter">Filter by Project</label>
+              <select id="nonTetonProjectFilter">
+                <option value="all">All Projects</option>
+                <option value="Ambrose">Ambrose</option>
+                <option value="BlackFoot21">BlackFoot21</option>
+                <option value="Nanaka">Nanaka</option>
+                <option value="Penrose">Penrose</option>
+              </select>
+            </div>
+
+            <div class="filter-group grow">
+              <label for="nonTetonSearchInput">Search Non Teton Racks</label>
+              <input type="search" id="nonTetonSearchInput" placeholder="Search Project, Rack Location (e.g., RK-0101), Serial No., Part No., Stage, or Remarks…" />
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="nonTetonAddInfoBtn">+ Add Information</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="nonTetonAddRowBtn">+ Add Row</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="nonTetonCopyBtn">Copy Table</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="nonTetonExportCsvBtn">Export CSV</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="nonTetonPrintBtn">Print / PDF</button>
+              <button type="button" class="btn btn-danger-ghost btn-sm" id="nonTetonClearAllBtn">Clear All</button>
+            </div>
+          </div>
+
+          <article class="card" id="nonTetonRacksCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title">Non Teton Racks — Rack Tracking Sheet</h2>
+                <p class="card-desc">Click <strong>+ Add Information</strong> to add a rack, or use <strong>↑ / ↓</strong>, <strong>Color</strong>, and <strong>Edit / Del</strong> on any row.</p>
+              </div>
+              <div class="inline-controls">
+                <button type="button" class="btn btn-ghost btn-sm" id="nonTetonExpandAllBtn" title="Maximize all bay groups">Maximize All</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="nonTetonCollapseAllBtn" title="Minimize all bay groups">Minimize All</button>
+                <span class="pill pill-info" id="nonTetonActiveBadge">0 Active Racks · 14 Rows</span>
+              </div>
+            </div>
+
+            <div class="teton3-sheet-wrap">
+              <table class="teton3-sheet" id="nonTetonRacksTable">
+                <thead>
+                  <tr>
+                    <th colspan="9" class="teton3-banner">Non Teton Racks</th>
+                  </tr>
+                  <tr>
+                    <th class="teton3-col-no">No.</th>
+                    <th class="teton3-col-bay">Test Bay</th>
+                    <th class="teton3-col-proj">Project</th>
+                    <th class="teton3-col-loc">Rack Location</th>
+                    <th class="teton3-col-sn">Rack Serial No.</th>
+                    <th class="teton3-col-pn">Rack Part No.</th>
+                    <th class="teton3-col-stage">Rack Stage</th>
+                    <th class="teton3-col-rem">Remarks / Issue / Follow blade / Rack</th>
+                    <th class="col-row-act teton3-col-act">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="nonTetonRacksBody"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- ==================== VIEW 9: UNDER HQ / AWS CUSTOMER BLADE ==================== -->
+        <section class="view" id="view-hq-aws-blade" aria-label="Under HQ / AWS Customer Blade Monitoring">
+          <div class="filter-bar card">
+            <div class="filter-group">
+              <label for="hqAwsStatusFilter">Filter by Status</label>
+              <select id="hqAwsStatusFilter">
+                <option value="all">All Statuses</option>
+                <option value="Ongoing">Ongoing</option>
+                <option value="Done release">Done release</option>
+              </select>
+            </div>
+
+            <div class="filter-group grow">
+              <label for="hqAwsSearchInput">Search Monitoring Data</label>
+              <input type="search" id="hqAwsSearchInput" placeholder="Search Rack / Blade, Serial No., Location, HQ / AWS remarks, Date, or Status…" />
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="hqAwsAddInfoBtn">+ Add Data</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="hqAwsAddRowBtn">+ Add Row</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="hqAwsCopyBtn">Copy Table</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="hqAwsExportCsvBtn">Export CSV</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="hqAwsPrintBtn">Print / PDF</button>
+              <button type="button" class="btn btn-danger-ghost btn-sm" id="hqAwsClearAllBtn">Clear All</button>
+            </div>
+          </div>
+
+          <article class="card" id="hqAwsMonitoringCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title">Under HQ / AWS Customer Blade — Data Gathering</h2>
+                <p class="card-desc">Click <strong>+ Add Data</strong> to log a blade/rack under HQ or AWS monitoring, or use <strong>↑ / ↓</strong>, <strong>Color</strong>, and <strong>Edit / Del</strong> on any row.</p>
+              </div>
+              <div class="inline-controls">
+                <span class="pill pill-info" id="hqAwsActiveBadge">0 Active · 5 Rows</span>
+              </div>
+            </div>
+
+            <section class="hq-monitoring-section" id="hqAwsOngoingSection" aria-label="Ongoing monitoring">
+              <div class="card-header wrap">
+                <h3 class="card-title">Ongoing Monitoring</h3>
+                <div class="inline-controls">
+                  <button type="button" class="btn btn-ghost btn-sm" id="hqAwsViewOngoingBtn">View Ongoing</button>
+                  <button type="button" class="btn btn-secondary btn-sm" id="hqAwsCopyOngoingBtn">Copy Ongoing List</button>
+                </div>
+              </div>
+              <div class="teton3-sheet-wrap">
+                <table class="teton3-sheet hq-sheet" id="hqAwsOngoingTable">
+                  <thead>
+                    <tr><th colspan="11" class="hq-banner">Ongoing Monitoring</th></tr>
+                    <tr class="hq-col-row">
+                      <th class="hq-col-no">No.</th>
+                      <th class="hq-col-rb">Rack / Blade</th>
+                      <th class="hq-col-unit">Unit / U-Position</th>
+                      <th class="hq-col-sn">Serial No.</th>
+                      <th class="hq-col-loc">Location (GEN6 Rack)</th>
+                      <th class="hq-col-rem">HQ / AWS remarks</th>
+                      <th class="hq-col-date">Date</th>
+                      <th class="hq-col-status">Status</th>
+                      <th class="hq-col-monitoring-by">Monitoring By</th>
+                      <th class="hq-col-rel">Date release</th>
+                      <th class="col-row-act hq-col-act">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="hqAwsOngoingBody"></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="hq-monitoring-section" id="hqAwsDoneReleaseSection" aria-label="Done release monitoring">
+              <h3 class="card-title">Done Release Monitoring</h3>
+              <div class="teton3-sheet-wrap">
+                <table class="teton3-sheet hq-sheet" id="hqAwsDoneReleaseTable">
+                  <thead>
+                    <tr><th colspan="11" class="hq-banner">Done Release Monitoring</th></tr>
+                    <tr class="hq-col-row">
+                      <th class="hq-col-no">No.</th>
+                      <th class="hq-col-rb">Rack / Blade</th>
+                      <th class="hq-col-unit">Unit / U-Position</th>
+                      <th class="hq-col-sn">Serial No.</th>
+                      <th class="hq-col-loc">Location (GEN6 Rack)</th>
+                      <th class="hq-col-rem">HQ / AWS remarks</th>
+                      <th class="hq-col-date">Date</th>
+                      <th class="hq-col-status">Status</th>
+                      <th class="hq-col-monitoring-by">Monitoring By</th>
+                      <th class="hq-col-rel">Date release</th>
+                      <th class="col-row-act hq-col-act">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="hqAwsDoneReleaseBody"></tbody>
+                </table>
+              </div>
+            </section>
+          </article>
+        </section>
+
+        <!-- ==================== VIEW 10: EMAIL GENERATE (FROM DAILY REPORT AWS) ==================== -->
+        <section class="view" id="view-email-generate" aria-label="Email Generate">
+          <!-- Source Date, Shift & Generator Actions -->
+          <div class="filter-bar card aws-week-bar">
+            <div class="aws-week-nav">
+              <button type="button" class="btn btn-secondary btn-sm" id="emailGenPrevDayBtn">← Prev Day</button>
+              <div class="filter-group" style="min-width:170px">
+                <label for="emailGenDateInput">Daily Report Date</label>
+                <input type="date" id="emailGenDateInput" />
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="emailGenNextDayBtn">Next Day →</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="emailGenTodayBtn">Today</button>
+            </div>
+
+            <div class="daily-shift-switcher" id="emailGenShiftSwitcher" role="group" aria-label="Email Report Shift">
+              <button type="button" class="daily-shift-btn active" data-email-shift="day" aria-pressed="true">
+                <span class="shift-icon" aria-hidden="true">☀</span>
+                <span class="shift-name">Day Shift</span>
+                <span class="shift-time">8:00 AM – 8:00 PM</span>
+              </button>
+              <button type="button" class="daily-shift-btn" data-email-shift="night" aria-pressed="false">
+                <span class="shift-icon" aria-hidden="true">🌙</span>
+                <span class="shift-name">Night Shift</span>
+                <span class="shift-time">8:00 PM – 8:00 AM</span>
+              </button>
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="emailGenGenerateBtn">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+                Generate Email View
+              </button>
+              <button type="button" class="btn btn-success btn-sm" id="emailGenCopyRichBtn" title="Copy generated report with color tables — paste directly (Ctrl + V) into Outlook, Gmail, or Teams">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Copy Generated Report (Paste to Email)
+              </button>
+              <button type="button" class="btn btn-ghost btn-sm" id="emailGenCopyTextBtn">Copy Plain Text</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="emailGenMailtoBtn">Open Mail App</button>
+            </div>
+          </div>
+
+          <!-- Email Settings & Optional Cause of Gap -->
+          <article class="card">
+            <div class="email-gen-options-grid">
+              <div class="field">
+                <label for="emailGenGroupSelect">Shift Group</label>
+                <select id="emailGenGroupSelect">
+                  <option value="A">Shift A</option>
+                  <option value="B">Shift B</option>
+                  <option value="C">Shift C</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="emailGenThemeSelect">Email Table Style</label>
+                <select id="emailGenThemeSelect">
+                  <option value="dark">Dark Table (Matches Photo)</option>
+                  <option value="light">Light Table (White Background)</option>
+                </select>
+              </div>
+              <div class="field email-gen-checkbox-field">
+                <div class="email-gen-check-group">
+                  <label class="email-gen-check-label">
+                    <input type="checkbox" id="emailGenIncludeGen6" checked />
+                    <span>Include Gen 6 Hourly</span>
+                  </label>
+                  <label class="email-gen-check-label">
+                    <input type="checkbox" id="emailGenIncludeSlotMap" checked />
+                    <span>Include GEN6 Rack Slot Map</span>
+                  </label>
+                  <label class="email-gen-check-label">
+                    <input type="checkbox" id="emailGenIncludeHandover" checked />
+                    <span>Include Hand Over Task</span>
+                  </label>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" id="emailGenEditSourceBtn">Edit Daily Report AWS →</button>
+              </div>
+              <div class="field email-gen-cause-field">
+                <label for="emailGenCauseInput">Main Cause of Gap / Remarks (Optional)</label>
+                <textarea id="emailGenCauseInput" rows="2" placeholder="Optional: Enter main cause of gap or shift handover notes… (Shift + Enter for new line)"></textarea>
+              </div>
+            </div>
+          </article>
+
+          <!-- Generated Email Preview Card -->
+          <article class="card email-preview-card" id="emailGenPreviewCard">
+            <div class="card-header wrap">
+              <div>
+                <h2 class="card-title">Generated Email Preview — Ready to Copy &amp; Paste</h2>
+                <p class="card-desc">Live data pulled from <strong>Daily Report AWS</strong> (Capacity/Plan/Actual/GAP/Percentage + Testing &amp; Pending Status + Gen 6 Hourly Shift Report + BLOCKERS &amp; ADO + GEN6 Rack Slot Map + HAND OVER TASK TO). Click <strong>Copy Generated Report</strong> and press <strong>Ctrl + V</strong> in Outlook or Gmail.</p>
+              </div>
+              <div class="inline-controls">
+                <button type="button" class="btn btn-secondary btn-sm" id="emailGenDownloadSlotImgBtn" title="Download the full GEN6 Rack Slot Map as a crisp PNG image">Download Slot Map PNG</button>
+                <span class="pill daily-shift-pill is-day" id="emailGenShiftBadge">☀ DAY SHIFT · 8:00 AM – 8:00 PM</span>
+              </div>
+            </div>
+
+            <div class="email-subject-bar">
+              <span class="email-subject-label">Subject:</span>
+              <code class="email-subject-val" id="emailGenSubjectText"></code>
+              <button type="button" class="btn btn-success btn-sm" id="emailGenCopyReportInlineBtn" title="Copy the full generated report and paste directly into your email">Copy Generated Report</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="emailGenCopySubjectOnlyBtn" title="Copy only the email subject line">Copy Subject Only</button>
+            </div>
+
+            <div class="email-preview-shell" id="emailGenPreviewShell">
+              <div class="email-preview-canvas" id="emailGenPreviewCanvas"></div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CREATE / EDIT ACCOUNT PROFILE ==================== -->
+  <dialog id="employeeModal" class="modal" aria-labelledby="employeeModalTitle">
+    <form id="employeeForm" class="modal-card" method="dialog" novalidate>
+      <div class="modal-header">
+        <div>
+          <h2 id="employeeModalTitle">Create Account Profile</h2>
+          <p class="modal-sub">Set account Name, ID, Password, role, and access permissions.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="employeeModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body form-grid">
+        <input type="hidden" id="empIdField" />
+
+        <div class="field">
+          <label for="empName">Full Name <span class="req">*</span></label>
+          <input type="text" id="empName" required placeholder="e.g., Maya Lin" />
+        </div>
+
+        <div class="field">
+          <label for="empCode">Account ID <span class="req">*</span></label>
+          <input type="text" id="empCode" required placeholder="e.g., YMXXXXX" />
+        </div>
+
+        <div class="field">
+          <label for="empPassword">Password <span class="req">*</span></label>
+          <div class="pwd-input-wrap">
+            <input type="text" id="empPassword" required placeholder="e.g., user123" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="empRoleType">Account Type</label>
+          <select id="empRoleType">
+            <option value="user">Standard User</option>
+            <option value="admin">Admin (Full Access)</option>
+          </select>
+        </div>
+
+        <div class="field span-2" id="empModalPermsWrap">
+          <label>Module Access Permissions <span style="font-weight:400;color:var(--text-muted)">(Leave unchecked for Empty / Profile-only access)</span></label>
+          <div class="perm-checkbox-grid" id="empModalPermsGrid"></div>
+        </div>
+
+        <div class="field span-2">
+          <label for="empRole">Job Title / Role</label>
+          <input type="text" id="empRole" placeholder="e.g., Operations Specialist" />
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" data-close-modal="employeeModal">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="employeeSubmitBtn">Save Profile</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ==================== MODAL: RECORD / EDIT ENTRY ==================== -->
+  <dialog id="kpiModal" class="modal" aria-labelledby="kpiModalTitle">
+    <form id="kpiModalForm" class="modal-card" method="dialog" novalidate>
+      <div class="modal-header">
+        <div>
+          <h2 id="kpiModalTitle">Record Metric</h2>
+          <p class="modal-sub">Log or update a performance entry for an account.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="kpiModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body form-grid">
+        <input type="hidden" id="modRecId" />
+
+        <div class="field span-2">
+          <label for="modRecEmployee">Account Profile <span class="req">*</span></label>
+          <select id="modRecEmployee" required></select>
+        </div>
+
+        <div class="field">
+          <label for="modRecCategory">Category <span class="req">*</span></label>
+          <select id="modRecCategory" required></select>
+        </div>
+
+        <div class="field">
+          <label for="modRecDate">Record Date <span class="req">*</span></label>
+          <input type="date" id="modRecDate" required />
+        </div>
+
+        <div class="field span-2" id="modRecCustomNameWrap" hidden>
+          <label for="modRecCustomName">Custom Metric Name <span class="req">*</span></label>
+          <input type="text" id="modRecCustomName" placeholder="e.g., Renewal Rate" />
+        </div>
+
+        <div class="field">
+          <label for="modRecActual">Actual Value <span class="req">*</span></label>
+          <div class="input-with-unit">
+            <input type="number" id="modRecActual" step="any" min="0" required />
+            <span class="unit-tag" id="modRecUnitTag">$</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="modRecTarget">Target Value <span class="req">*</span></label>
+          <div class="input-with-unit">
+            <input type="number" id="modRecTarget" step="any" min="0.01" required />
+            <span class="unit-tag" id="modRecTargetUnitTag">$</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="modRecUnit">Unit</label>
+          <input type="text" id="modRecUnit" maxlength="16" placeholder="$, %, deals, pts" />
+        </div>
+
+        <div class="field">
+          <label for="modRecPeriod">Reporting Period</label>
+          <input type="text" id="modRecPeriod" maxlength="32" placeholder="e.g., Nov 2026" />
+        </div>
+
+        <div class="field span-2">
+          <div class="attainment-preview" id="modalAttainmentPreview">
+            <div>
+              <div class="preview-label">Attainment Preview</div>
+              <div class="preview-sub">Calculated as (Actual ÷ Target) × 100%</div>
+            </div>
+            <div class="preview-value">—</div>
+          </div>
+        </div>
+
+        <div class="field span-2">
+          <label for="modRecNotes">Notes / Remarks</label>
+          <textarea id="modRecNotes" rows="3" placeholder="Optional context or highlights…"></textarea>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" data-close-modal="kpiModal">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="kpiModalSubmitBtn">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ==================== MODAL: AWS GRAPH DATA & SETTINGS ==================== -->
+  <dialog id="awsGraphSettingsModal" class="modal modal-wide" aria-labelledby="awsGraphSettingsTitle">
+    <form id="awsGraphSettingsForm" class="modal-card" method="dialog" novalidate>
+      <div class="modal-header">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <h2 id="awsGraphSettingsTitle">AWS Graph Data &amp; Settings</h2>
+            <span class="pill pill-info" id="awsSettingsWeekPill">Fri – Thu</span>
+          </div>
+          <p class="modal-sub">Enter all Friday–Thursday Input &amp; Output numbers and comments, or customize graph display options.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="awsGraphSettingsModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs-bar">
+        <div class="segmented" role="tablist" aria-label="AWS graph settings sections">
+          <button type="button" class="seg-btn active" id="awsSettingsDataTabBtn" data-aws-set-tab="data" role="tab" aria-selected="true">Input &amp; Output Data (Fri–Thu)</button>
+          <button type="button" class="seg-btn" data-aws-set-tab="display" role="tab" aria-selected="false">Graph Display Settings</button>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="awsBatchClearBtn">Clear All 7 Days</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Tab 1: Batch Friday -> Thursday Input & Output Data Entry -->
+        <div id="awsSettingsTabData">
+          <div class="aws-batch-proj-bar">
+            <div class="aws-batch-proj-left">
+              <label for="awsBatchProjectSelect">Project:</label>
+              <select id="awsBatchProjectSelect">
+                <option value="headnode_l10">Headnode L10</option>
+                <option value="jbog_l10">Jbog L10</option>
+                <option value="teton3pds_rack_l11">Teton3pds Rack L11</option>
+                <option value="cm_sw_l10">CM SW L10</option>
+              </select>
+              <label for="awsBatchCycleSelect">Cycle:</label>
+              <select id="awsBatchCycleSelect" style="min-width:140px">
+                <option value="fri-thu">Fri – Thu</option>
+                <option value="mon-sun">Mon – Sun</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-danger-ghost btn-sm" id="awsBatchClearAllProjBtn" title="Reset Total Input/Output to 0 and clear all Input/Output comments for all 4 projects">Clear All 4 Projects (I/O + Comments)</button>
+          </div>
+
+          <div class="aws-batch-target-bar">
+            <span class="aws-batch-clear-label">Daily Target:</span>
+            <label class="dash-target-field">
+              <span>Target Input:</span>
+              <input type="number" id="awsBatchTargetInput" min="0" step="any" placeholder="0" />
+            </label>
+            <label class="dash-target-field">
+              <span>Target Output:</span>
+              <input type="number" id="awsBatchTargetOutput" min="0" step="any" placeholder="0" />
+            </label>
+            <span class="aws-batch-proj-hint">Draws the dashed Target Input &amp; Target Output lines for this project.</span>
+          </div>
+
+          <div class="aws-batch-clear-panel">
+            <div class="aws-batch-clear-row">
+              <span class="aws-batch-clear-label">Total I/O:</span>
+              <div class="aws-batch-clear-comments-group">
+                <button type="button" class="btn btn-ghost btn-sm" id="awsBatchClearInputNumsBtn" title="Set all 7 Total Input values to 0 for this project">Clear Total Input</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="awsBatchClearOutputNumsBtn" title="Set all 7 Total Output values to 0 for this project">Clear Total Output</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="awsBatchClearIoNumsBtn" title="Set both Total Input &amp; Total Output to 0 for this project (keeps comments)">Clear Total I/O</button>
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="awsBatchClearAllProjNumsBtn" title="Set Total Input &amp; Total Output to 0 across all 4 projects (keeps comments)">All 4 Projects I/O</button>
+              </div>
+            </div>
+            <div class="aws-batch-clear-row">
+              <span class="aws-batch-clear-label">Comments:</span>
+              <div class="aws-batch-clear-comments-group">
+                <button type="button" class="btn btn-ghost btn-sm" id="awsBatchClearInputCommentsBtn" title="Clear all 7 Input Comments for this project (keeps numbers)">Clear Input Comment</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="awsBatchClearOutputCommentsBtn" title="Clear all 7 Output Comments for this project (keeps numbers)">Clear Output Comment</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="awsBatchClearIoCommentsBtn" title="Clear both Input &amp; Output Comments for this project (keeps numbers)">Clear I/O Comments</button>
+                <button type="button" class="btn btn-danger-ghost btn-sm" id="awsBatchClearAllProjCommentsBtn" title="Clear all Input &amp; Output Comments across all 4 projects (keeps numbers)">All 4 Projects Comments</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table aws-batch-table">
+              <thead>
+                <tr>
+                  <th id="awsSettingsCycleColHeader">Day (Fri → Thu)</th>
+                  <th style="width:110px">Total Input</th>
+                  <th>Input Comment (hover)</th>
+                  <th style="width:110px">Total Output</th>
+                  <th>Output Comment (hover)</th>
+                </tr>
+              </thead>
+              <tbody id="awsBatchDataBody"></tbody>
+            </table>
+          </div>
+
+          <div class="aws-batch-summary" id="awsBatchSummaryBar"></div>
+        </div>
+
+        <!-- Tab 2: Graph Display Settings -->
+        <div id="awsSettingsTabDisplay" hidden>
+          <div class="form-grid">
+            <div class="field span-2">
+              <label for="awsSetTitle">Graph Title</label>
+              <input type="text" id="awsSetTitle" placeholder="AWS Project — Total Input Graph (Friday to Thursday)" />
+            </div>
+
+            <div class="field">
+              <label for="awsSetDefaultMode">Default Series View</label>
+              <select id="awsSetDefaultMode">
+                <option value="input">Total Input</option>
+                <option value="both">Input vs Output</option>
+                <option value="output">Total Output</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="awsSetUnit">Unit / Suffix (Optional)</label>
+              <input type="text" id="awsSetUnit" maxlength="16" placeholder="e.g., units, racks, pcs" />
+            </div>
+
+            <div class="field">
+              <label for="awsSetYMax">Y-Axis Max Scale (Leave blank for Auto)</label>
+              <input type="number" id="awsSetYMax" min="1" step="any" placeholder="Auto" />
+            </div>
+
+            <div class="field">
+              <label for="awsSetTargetLine">Daily Target / Goal Line (Optional)</label>
+              <input type="number" id="awsSetTargetLine" min="1" step="any" placeholder="e.g., 300" />
+            </div>
+
+            <div class="field">
+              <label for="awsSetInputColor">Input Bar Color</label>
+              <div class="color-picker-row">
+                <input type="color" id="awsSetInputColor" value="#6366f1" />
+                <span class="color-hex-label" id="awsSetInputColorHex">#6366f1</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="awsSetOutputColor">Output Bar Color</label>
+              <div class="color-picker-row">
+                <input type="color" id="awsSetOutputColor" value="#10b981" />
+                <span class="color-hex-label" id="awsSetOutputColorHex">#10b981</span>
+              </div>
+            </div>
+
+            <div class="field span-2">
+              <label class="checkbox-row">
+                <input type="checkbox" id="awsSetShowValues" checked />
+                <span>Show numeric value labels above bars</span>
+              </label>
+            </div>
+
+            <div class="field span-2" style="align-items:flex-start">
+              <button type="button" class="btn btn-ghost btn-sm" id="awsResetDisplaySettingsBtn">Reset Display Defaults</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" data-close-modal="awsGraphSettingsModal">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Data &amp; Settings</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ==================== MODAL: ADD / EDIT RACK INFORMATION ==================== -->
+  <dialog class="modal" id="rackEntryModal" aria-labelledby="rackEntryModalTitle">
+    <form id="rackEntryForm" class="modal-card" method="dialog" novalidate>
+      <div class="modal-header">
+        <div>
+          <h2 id="rackEntryModalTitle">Add Rack Information</h2>
+          <p class="modal-sub" id="rackEntryModalSub">Enter Test Bay, Rack Location (RK-0101), Serial No., Part No., Stage, and Remarks.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="rackEntryModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body form-grid">
+        <input type="hidden" id="rackModalType" value="teton3" />
+        <input type="hidden" id="rackModalRowId" value="" />
+
+        <div class="field">
+          <label for="rackModalBay">Group / Test Bay</label>
+          <select id="rackModalBay">
+            <option value="">— Select Group / Test Bay —</option>
+            <option value="Bay 1">Test Bay 1</option>
+            <option value="Bay 2">Test Bay 2</option>
+            <option value="Bay 3">Test Bay 3</option>
+            <option value="Bay 4">Test Bay 4</option>
+            <option value="Bay 5">Test Bay 5</option>
+            <option value="Bay 6">Test Bay 6</option>
+            <option value="Bay 7">Test Bay 7</option>
+            <option value="Bay 8">Test Bay 8</option>
+            <option value="Bay 9">Test Bay 9</option>
+            <option value="Bay 10">Test Bay 10</option>
+            <option value="Bay 11">Test Bay 11</option>
+            <option value="Pending WT">Pending WT Rack (Not Yet Testing)</option>
+          </select>
+        </div>
+
+        <div class="field" id="rackModalProjectWrap" hidden>
+          <label for="rackModalProject">Project (Non Teton)</label>
+          <select id="rackModalProject">
+            <option value="">— Select Project —</option>
+            <option value="Ambrose">Ambrose</option>
+            <option value="BlackFoot21">BlackFoot21</option>
+            <option value="Nanaka">Nanaka</option>
+            <option value="Penrose">Penrose</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="rackModalLocation">Rack Location (RK-XXX)</label>
+          <input type="text" id="rackModalLocation" placeholder="e.g., RK-0101" autocomplete="off" />
+        </div>
+
+        <div class="field">
+          <label for="rackModalSerial">Rack Serial No.</label>
+          <input type="text" id="rackModalSerial" placeholder="Enter Rack Serial No." autocomplete="off" />
+        </div>
+
+        <div class="field">
+          <label for="rackModalPart">Rack Part No.</label>
+          <input type="text" id="rackModalPart" placeholder="Enter Rack Part No." autocomplete="off" />
+        </div>
+
+        <div class="field span-2">
+          <label for="rackModalStage" id="rackModalStageLabel">Rack Stage</label>
+          <select id="rackModalStageSelect" hidden>
+            <option value="">— Select Rack Stage —</option>
+            <option value="WT">WT</option>
+            <option value="P1">P1</option>
+            <option value="TN">TN</option>
+            <option value="TO">TO</option>
+            <option value="TP">TP</option>
+            <option value="SV">SV</option>
+            <option value="RT">RT</option>
+            <option value="PX">PX</option>
+            <option value="W3">W3</option>
+            <option value="FL">FL</option>
+            <option value="K2">K2</option>
+            <option value="NS">NS — Pass Rack</option>
+          </select>
+          <input type="text" id="rackModalStage" placeholder="e.g., Testing, Burn-in, Pending Retest, Completed" autocomplete="off" />
+          <div class="field-hint" id="rackModalStageHint" hidden>Selecting <strong>NS</strong> automatically highlights the row in <strong>Green</strong> (Pass Rack).</div>
+        </div>
+
+        <div class="field span-2">
+          <label for="rackModalRemarks">Remarks / Issue / Follow blade / Rack</label>
+          <textarea id="rackModalRemarks" rows="3" placeholder="Enter remarks, issues, or follow-up blade/rack details… (Shift + Enter for new line)"></textarea>
+          <div class="field-hint">Press <kbd>Shift</kbd> + <kbd>Enter</kbd> (or <kbd>Enter</kbd>) to insert a new line.</div>
+        </div>
+
+        <div class="field span-2">
+          <label>Row Color Coding</label>
+          <input type="hidden" id="rackModalColor" value="" />
+          <div class="rack-modal-color-picker" id="rackModalColorPicker" role="radiogroup" aria-label="Row color coding">
+            <button type="button" class="rack-color-option active" data-rack-modal-color="" aria-checked="true" title="No color">
+              <span class="rack-swatch swatch-none" aria-hidden="true"></span>
+              <span>None</span>
+            </button>
+            <button type="button" class="rack-color-option" data-rack-modal-color="red" aria-checked="false" title="Red">
+              <span class="rack-swatch swatch-red" aria-hidden="true"></span>
+              <span>Red</span>
+            </button>
+            <button type="button" class="rack-color-option" data-rack-modal-color="orange" aria-checked="false" title="Orange">
+              <span class="rack-swatch swatch-orange" aria-hidden="true"></span>
+              <span>Orange</span>
+            </button>
+            <button type="button" class="rack-color-option" data-rack-modal-color="yellow" aria-checked="false" title="Yellow">
+              <span class="rack-swatch swatch-yellow" aria-hidden="true"></span>
+              <span>Yellow</span>
+            </button>
+            <button type="button" class="rack-color-option" data-rack-modal-color="green" aria-checked="false" title="Green">
+              <span class="rack-swatch swatch-green" aria-hidden="true"></span>
+              <span>Green</span>
+            </button>
+            <button type="button" class="rack-color-option" data-rack-modal-color="blue" aria-checked="false" title="Blue">
+              <span class="rack-swatch swatch-blue" aria-hidden="true"></span>
+              <span>Blue</span>
+            </button>
+            <button type="button" class="rack-color-option" data-rack-modal-color="purple" aria-checked="false" title="Purple">
+              <span class="rack-swatch swatch-purple" aria-hidden="true"></span>
+              <span>Purple</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" data-close-modal="rackEntryModal">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="rackModalSubmitBtn">Save Information</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ==================== MODAL: ADD / EDIT UNDER HQ / AWS MONITORING ==================== -->
+  <dialog class="modal" id="hqAwsBladeModal" aria-labelledby="hqAwsBladeModalTitle">
+    <form id="hqAwsBladeForm" class="modal-card" method="dialog" novalidate>
+      <div class="modal-header">
+        <div>
+          <h2 id="hqAwsBladeModalTitle">Add Under HQ / AWS Monitoring Data</h2>
+          <p class="modal-sub" id="hqAwsBladeModalSub">Select a GEN6 rack location and U-position, then enter the monitoring details.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="hqAwsBladeModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body form-grid">
+        <input type="hidden" id="hqModalRowId" value="" />
+
+        <div class="field">
+          <label for="hqModalRackBlade">Rack / Blade</label>
+          <select id="hqModalRackBlade">
+            <option value="">— Select Rack / Blade —</option>
+            <option value="L11 Rack">L11 Rack</option>
+            <option value="L10 CM SW">L10 CM SW</option>
+            <option value="L10 Jbog">L10 Jbog</option>
+            <option value="L10 HN">L10 HN</option>
+            <option value="Ambrose Rack">Ambrose Rack</option>
+            <option value="Nanaka Rack">Nanaka Rack</option>
+            <option value="BF21 Rack">BF21 Rack</option>
+            <option value="Penrose Rack">Penrose Rack</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="hqModalLocation">Location (GEN6 Rack)</label>
+          <select id="hqModalLocation">
+            <option value="">— Select GEN6 Rack —</option>
+          </select>
+        </div>
+
+        <div class="field" id="hqModalUnitField">
+          <label for="hqModalUnit">Unit / U-Position</label>
+          <select id="hqModalUnit">
+            <option value="">— Select GEN6 U-Position —</option>
+          </select>
+          <div class="field-hint" id="hqModalUnitHint">Select a U-position registered in the GEN6 Rack Slot Map.</div>
+        </div>
+
+        <div class="field">
+          <label for="hqModalSerial">Serial No.</label>
+          <input type="text" id="hqModalSerial" placeholder="Enter Serial No." autocomplete="off" />
+        </div>
+
+        <div class="field">
+          <label for="hqModalStatus">Status <span aria-hidden="true">*</span></label>
+          <select id="hqModalStatus" required>
+            <option value="">— Select Status —</option>
+            <option value="Ongoing">Ongoing</option>
+            <option value="Done release">Done release</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="hqModalMonitoringBy">Monitoring By <span aria-hidden="true">*</span></label>
+          <select id="hqModalMonitoringBy" required>
+            <option value="">— Select Monitoring By —</option>
+            <option value="Under AWS monitoring">Under AWS monitoring</option>
+            <option value="Under HQ monitoring">Under HQ monitoring</option>
+            <option value="Under Engineers Monitoring">Under Engineers Monitoring</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="hqModalDate">Date <span aria-hidden="true">*</span></label>
+          <input type="date" id="hqModalDate" required />
+        </div>
+
+        <div class="field">
+          <label for="hqModalDateRelease">Date release</label>
+          <input type="date" id="hqModalDateRelease" />
+        </div>
+
+        <div class="field span-2">
+          <label for="hqModalRemarks">HQ / AWS remarks</label>
+          <textarea id="hqModalRemarks" rows="3" placeholder="Enter HQ / AWS remarks, customer blade issue, or monitoring notes… (Shift + Enter for new line)"></textarea>
+          <div class="field-hint">Press <kbd>Shift</kbd> + <kbd>Enter</kbd> (or <kbd>Enter</kbd>) to insert a new line.</div>
+        </div>
+
+        <div class="field span-2">
+          <label>Row Color Coding</label>
+          <input type="hidden" id="hqModalColor" value="" />
+          <div class="rack-modal-color-picker" id="hqModalColorPicker" role="radiogroup" aria-label="Monitoring row color coding">
+            <button type="button" class="rack-color-option active" data-hq-modal-color="" aria-checked="true" title="No color">
+              <span class="rack-swatch swatch-none" aria-hidden="true"></span>
+              <span>None</span>
+            </button>
+            <button type="button" class="rack-color-option" data-hq-modal-color="red" aria-checked="false" title="Red">
+              <span class="rack-swatch swatch-red" aria-hidden="true"></span>
+              <span>Red</span>
+            </button>
+            <button type="button" class="rack-color-option" data-hq-modal-color="orange" aria-checked="false" title="Orange">
+              <span class="rack-swatch swatch-orange" aria-hidden="true"></span>
+              <span>Orange</span>
+            </button>
+            <button type="button" class="rack-color-option" data-hq-modal-color="yellow" aria-checked="false" title="Yellow">
+              <span class="rack-swatch swatch-yellow" aria-hidden="true"></span>
+              <span>Yellow</span>
+            </button>
+            <button type="button" class="rack-color-option" data-hq-modal-color="green" aria-checked="false" title="Green">
+              <span class="rack-swatch swatch-green" aria-hidden="true"></span>
+              <span>Green</span>
+            </button>
+            <button type="button" class="rack-color-option" data-hq-modal-color="blue" aria-checked="false" title="Blue">
+              <span class="rack-swatch swatch-blue" aria-hidden="true"></span>
+              <span>Blue</span>
+            </button>
+            <button type="button" class="rack-color-option" data-hq-modal-color="purple" aria-checked="false" title="Purple">
+              <span class="rack-swatch swatch-purple" aria-hidden="true"></span>
+              <span>Purple</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" data-close-modal="hqAwsBladeModal">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="hqModalSubmitBtn">Save Data</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- LAN Share Modal (Laptop & Mobile Access) -->
+  <dialog class="modal" id="lanShareModal" aria-labelledby="lanShareModalTitle">
+    <div class="modal-form">
+      <div class="modal-header">
+        <div>
+          <h3 id="lanShareModalTitle">Share on Local Network (Laptop &amp; Mobile)</h3>
+          <p class="modal-sub">Open this system on any laptop or mobile phone connected to the same Wi-Fi / LAN with live shared data.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="lanShareModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="lan-modal-status" id="lanModalStatusBanner"></div>
+
+        <div id="lanConnectedPanel" hidden>
+          <div class="lan-section-label">Open this link on any Laptop or Mobile (same Wi-Fi):</div>
+          <div class="lan-url-list" id="lanUrlList"></div>
+
+          <div class="lan-meta-row" id="lanSyncMetaRow"></div>
+
+          <div class="lan-steps-box">
+            <strong>Multi-Device Live Sync:</strong>
+            <ul>
+              <li>Every laptop and phone shares the same live accounts, permissions, AWS Project graphs, Daily Report AWS, Testing Status, and Gen 6 shift entries.</li>
+              <li>Each device keeps its own login session (e.g., Admin on PC and <code>YM</code> users on mobile at the same time).</li>
+              <li>If a mobile device cannot load the link, run <code>Allow-LAN-Firewall.bat</code> once as Administrator on the host PC.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="lanOfflinePanel">
+          <div class="lan-steps-box">
+            <strong>How to share to any Laptop or Mobile on your Wi-Fi:</strong>
+            <ol>
+              <li>Open the project folder on this PC and double-click <code>Start-LAN-Server.bat</code>.</li>
+              <li>Keep the black server window open — it will display your local Wi-Fi link (e.g., <code>http://192.168.x.x:8080</code>).</li>
+              <li>Open that link in Chrome, Safari, or Edge on any laptop or mobile phone on the same Wi-Fi.</li>
+              <li>Also open <code>http://localhost:8080</code> on this PC so your existing data automatically syncs to all devices!</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="lanSyncNowBtn" hidden>Sync Now</button>
+        <button type="button" class="btn btn-primary" data-close-modal="lanShareModal">Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ==================== MODAL: ADMIN SIDEBAR MENU ORDER ==================== -->
+  <dialog class="modal" id="menuOrderModal" aria-labelledby="menuOrderModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="menuOrderModalTitle">Arrange Sidebar Menu Order</h2>
+          <p class="modal-sub">Use <strong>↑ Up</strong> and <strong>↓ Down</strong> to rearrange menu items. Changes apply immediately and sync to all users.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="menuOrderModal" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="menu-order-list" id="menuOrderModalList"></div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" id="modalResetMenuOrderBtn">Reset Default Order</button>
+        <button type="button" class="btn btn-primary" data-close-modal="menuOrderModal">Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating Interactive Chart Tooltip -->
+  <div class="chart-tooltip" id="chartTooltip" role="tooltip" hidden></div>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js" defer></script>
+  <script src="charts.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

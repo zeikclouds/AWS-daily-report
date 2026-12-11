@@ -1,0 +1,2983 @@
+{
+  "app": "PulseHR",
+  "version": 5,
+  "exportedAt": "2026-12-01T10:38:54.646Z",
+  "employees": [
+    {
+      "id": "emp_admin",
+      "code": "admin001",
+      "name": "System Administrator",
+      "password": "password",
+      "roleType": "admin",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": true,
+        "awsProject": true,
+        "dailyReportAws": true,
+        "teton3pdsL11": true,
+        "nonTetonRack": true
+      },
+      "role": "System Administrator",
+      "department": "Administration",
+      "email": "admin@pulsehr.io",
+      "location": "HQ",
+      "hireDate": "2022-01-01",
+      "status": "Active",
+      "color": "#043450",
+      "bio": "Primary administrator with full access to all settings, user accounts, passwords, and permissions.",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 100,
+        "csat": 100
+      }
+    },
+    {
+      "id": "emp_mx2imkc5_fatsb",
+      "code": "YM2403027",
+      "name": "ALEXANDER MILLERA LALAP",
+      "password": "Bluemoon0708>",
+      "roleType": "user",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": false,
+        "awsProject": true,
+        "dailyReportAws": true,
+        "teton3pdsL11": true,
+        "nonTetonRack": true
+      },
+      "role": "Standard User",
+      "department": "General",
+      "email": "",
+      "location": "",
+      "hireDate": "2026-11-30",
+      "status": "Active",
+      "color": "#0d9488",
+      "bio": "",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 0,
+        "csat": 0
+      }
+    },
+    {
+      "id": "emp_mx2mngi9_6htbc",
+      "code": "YM2506071",
+      "name": "Fatin Khadijah Roslan",
+      "password": "BungaBunga!",
+      "roleType": "user",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": true,
+        "awsProject": false,
+        "dailyReportAws": false,
+        "teton3pdsL11": false,
+        "nonTetonRack": true
+      },
+      "role": "Standard User",
+      "department": "General",
+      "email": "",
+      "location": "",
+      "hireDate": "2026-11-30",
+      "status": "Active",
+      "color": "#059669",
+      "bio": "",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 0,
+        "csat": 0
+      }
+    },
+    {
+      "id": "emp_mx2odv11_68m5m",
+      "code": "YM2405059",
+      "name": "Michael",
+      "password": "Qwerty@12345678",
+      "roleType": "user",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": true,
+        "awsProject": true,
+        "dailyReportAws": true,
+        "teton3pdsL11": true,
+        "nonTetonRack": true
+      },
+      "role": "Standard User",
+      "department": "General",
+      "email": "",
+      "location": "",
+      "hireDate": "2026-11-30",
+      "status": "Active",
+      "color": "#d97706",
+      "bio": "",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 0,
+        "csat": 0
+      }
+    },
+    {
+      "id": "emp_mx2u5sl3_iyxvf",
+      "code": "YM2605090",
+      "name": "Paul Esguerra",
+      "password": "Chakot012!",
+      "roleType": "user",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": false,
+        "awsProject": true,
+        "dailyReportAws": true,
+        "teton3pdsL11": true,
+        "nonTetonRack": true
+      },
+      "role": "Standard User",
+      "department": "General",
+      "email": "",
+      "location": "",
+      "hireDate": "2026-11-30",
+      "status": "Active",
+      "color": "#e11d48",
+      "bio": "",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 0,
+        "csat": 0
+      }
+    },
+    {
+      "id": "emp_mx3xvd52_o3p5w",
+      "code": "YM2607120",
+      "name": "Jeffrey Ramos",
+      "password": "Jeffta@102192",
+      "roleType": "user",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": true,
+        "awsProject": true,
+        "dailyReportAws": true,
+        "teton3pdsL11": true,
+        "nonTetonRack": true
+      },
+      "role": "Standard User",
+      "department": "General",
+      "email": "",
+      "location": "",
+      "hireDate": "2026-12-01",
+      "status": "Active",
+      "color": "#7c3aed",
+      "bio": "",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 0,
+        "csat": 0
+      }
+    },
+    {
+      "id": "emp_mx4dmzf5_60r3i",
+      "code": "YM2602141",
+      "name": "marlon Martinez",
+      "password": "YM2602141",
+      "roleType": "user",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": true,
+        "awsProject": true,
+        "dailyReportAws": true,
+        "teton3pdsL11": true,
+        "nonTetonRack": true
+      },
+      "role": "Eng.",
+      "department": "General",
+      "email": "",
+      "location": "",
+      "hireDate": "2026-12-01",
+      "status": "Active",
+      "color": "#0d9488",
+      "bio": "",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 0,
+        "csat": 0
+      }
+    },
+    {
+      "id": "emp_mx4dofgu_j6jdl",
+      "code": "YM2602142",
+      "name": "JOEL CORTEZ MARTIN",
+      "password": "YM2602142",
+      "roleType": "user",
+      "permissions": {
+        "dashboard": true,
+        "hqAwsBlade": true,
+        "awsProject": true,
+        "dailyReportAws": true,
+        "teton3pdsL11": true,
+        "nonTetonRack": true
+      },
+      "role": "Eng.",
+      "department": "General",
+      "email": "",
+      "location": "",
+      "hireDate": "2026-12-01",
+      "status": "Active",
+      "color": "#db2777",
+      "bio": "",
+      "targets": {
+        "sales": 0,
+        "deals": 0,
+        "quality": 0,
+        "csat": 0
+      }
+    }
+  ],
+  "records": [],
+  "awsWeeks": [
+    {
+      "weekStart": "2026-12-04",
+      "projects": {
+        "headnode_l10": {
+          "fri": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        },
+        "jbog_l10": {
+          "fri": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        },
+        "teton3pds_rack_l11": {
+          "fri": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        },
+        "cm_sw_l10": {
+          "fri": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        }
+      }
+    },
+    {
+      "weekStart": "2026-11-27",
+      "projects": {
+        "headnode_l10": {
+          "fri": {
+            "input": 1,
+            "inputComment": "",
+            "output": 49,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 0,
+            "inputComment": "",
+            "output": 32,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 0,
+            "inputComment": "",
+            "output": 11,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 125,
+            "inputComment": "",
+            "output": 40,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        },
+        "jbog_l10": {
+          "fri": {
+            "input": 306,
+            "inputComment": "",
+            "output": 275,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 299,
+            "inputComment": "",
+            "output": 288,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 0,
+            "inputComment": "",
+            "output": 179,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 404,
+            "inputComment": "",
+            "output": 194,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        },
+        "teton3pds_rack_l11": {
+          "fri": {
+            "input": 14,
+            "inputComment": "",
+            "output": 15,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 6,
+            "inputComment": "",
+            "output": 19,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 9,
+            "inputComment": "",
+            "output": 4,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 24,
+            "inputComment": "",
+            "output": 13,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        },
+        "cm_sw_l10": {
+          "fri": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sat": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "sun": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "mon": {
+            "input": 8,
+            "inputComment": "",
+            "output": 151,
+            "outputComment": ""
+          },
+          "tue": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "wed": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          },
+          "thu": {
+            "input": 0,
+            "inputComment": "",
+            "output": 0,
+            "outputComment": ""
+          }
+        }
+      }
+    },
+    {
+      "weekStart": "2026-11-20",
+      "projects": {
+        "headnode_l10": {
+          "fri": {
+            "input": 42,
+            "inputComment": "Previous Fri Headnode L10 lot",
+            "output": 40,
+            "outputComment": "2 held for retest"
+          },
+          "sat": {
+            "input": 30,
+            "inputComment": "Weekend run",
+            "output": 30,
+            "outputComment": "Complete"
+          },
+          "sun": {
+            "input": 28,
+            "inputComment": "Sunday shift",
+            "output": 27,
+            "outputComment": "1 pending QA"
+          },
+          "mon": {
+            "input": 46,
+            "inputComment": "Monday intake",
+            "output": 45,
+            "outputComment": "98% complete"
+          },
+          "tue": {
+            "input": 44,
+            "inputComment": "Tuesday build",
+            "output": 44,
+            "outputComment": "All passed"
+          },
+          "wed": {
+            "input": 48,
+            "inputComment": "Mid-week peak",
+            "output": 46,
+            "outputComment": "2 delayed"
+          },
+          "thu": {
+            "input": 48,
+            "inputComment": "Thursday closeout",
+            "output": 48,
+            "outputComment": "100% shipped"
+          }
+        },
+        "jbog_l10": {
+          "fri": {
+            "input": 145,
+            "inputComment": "Prev Fri Jbog L10 intake",
+            "output": 140,
+            "outputComment": "5 pending burn-in"
+          },
+          "sat": {
+            "input": 110,
+            "inputComment": "Saturday Jbog L10",
+            "output": 110,
+            "outputComment": "Cleared"
+          },
+          "sun": {
+            "input": 95,
+            "inputComment": "Sunday Jbog L10",
+            "output": 92,
+            "outputComment": "3 held"
+          },
+          "mon": {
+            "input": 165,
+            "inputComment": "Monday Jbog L10",
+            "output": 160,
+            "outputComment": "5 rework"
+          },
+          "tue": {
+            "input": 160,
+            "inputComment": "Tuesday Jbog L10",
+            "output": 160,
+            "outputComment": "All passed"
+          },
+          "wed": {
+            "input": 175,
+            "inputComment": "Wednesday Jbog L10",
+            "output": 170,
+            "outputComment": "5 deferred"
+          },
+          "thu": {
+            "input": 190,
+            "inputComment": "Thursday Jbog L10 cutoff",
+            "output": 186,
+            "outputComment": "Target hit"
+          }
+        },
+        "teton3pds_rack_l11": {
+          "fri": {
+            "input": 26,
+            "inputComment": "Prev Fri L11 racks",
+            "output": 25,
+            "outputComment": "1 cable check"
+          },
+          "sat": {
+            "input": 20,
+            "inputComment": "Weekend L11 racks",
+            "output": 20,
+            "outputComment": "Cleared"
+          },
+          "sun": {
+            "input": 18,
+            "inputComment": "Sunday L11 racks",
+            "output": 18,
+            "outputComment": "Cleared"
+          },
+          "mon": {
+            "input": 34,
+            "inputComment": "Monday L11 racks",
+            "output": 32,
+            "outputComment": "2 pending test"
+          },
+          "tue": {
+            "input": 32,
+            "inputComment": "Tuesday L11 racks",
+            "output": 32,
+            "outputComment": "100% complete"
+          },
+          "wed": {
+            "input": 36,
+            "inputComment": "Wednesday L11 racks",
+            "output": 35,
+            "outputComment": "1 QA hold"
+          },
+          "thu": {
+            "input": 38,
+            "inputComment": "Thursday L11 racks",
+            "output": 38,
+            "outputComment": "Shipped on time"
+          }
+        },
+        "cm_sw_l10": {
+          "fri": {
+            "input": 340,
+            "inputComment": "Prev Fri CM SW L10 batch",
+            "output": 332,
+            "outputComment": "8 pending port check"
+          },
+          "sat": {
+            "input": 260,
+            "inputComment": "Saturday CM SW L10",
+            "output": 260,
+            "outputComment": "Cleared"
+          },
+          "sun": {
+            "input": 215,
+            "inputComment": "Sunday CM SW L10",
+            "output": 210,
+            "outputComment": "5 deferred"
+          },
+          "mon": {
+            "input": 390,
+            "inputComment": "Monday CM SW L10",
+            "output": 382,
+            "outputComment": "8 rework"
+          },
+          "tue": {
+            "input": 375,
+            "inputComment": "Tuesday CM SW L10",
+            "output": 375,
+            "outputComment": "100% complete"
+          },
+          "wed": {
+            "input": 400,
+            "inputComment": "Wednesday CM SW L10",
+            "output": 394,
+            "outputComment": "6 QA hold"
+          },
+          "thu": {
+            "input": 430,
+            "inputComment": "Thursday CM SW L10 cutoff",
+            "output": 425,
+            "outputComment": "Weekly goal met"
+          }
+        }
+      }
+    }
+  ],
+  "awsHistory": [
+    {
+      "id": "awsh_2026-12-06_teton3pds_rack_l11",
+      "date": "2026-12-06",
+      "weekStart": "2026-12-04",
+      "dayKey": "sun",
+      "projectId": "teton3pds_rack_l11",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.567Z"
+    },
+    {
+      "id": "awsh_2026-12-06_headnode_l10",
+      "date": "2026-12-06",
+      "weekStart": "2026-12-04",
+      "dayKey": "sun",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.566Z"
+    },
+    {
+      "id": "awsh_2026-12-06_jbog_l10",
+      "date": "2026-12-06",
+      "weekStart": "2026-12-04",
+      "dayKey": "sun",
+      "projectId": "jbog_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.566Z"
+    },
+    {
+      "id": "awsh_2026-12-05_teton3pds_rack_l11",
+      "date": "2026-12-05",
+      "weekStart": "2026-12-04",
+      "dayKey": "sat",
+      "projectId": "teton3pds_rack_l11",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.567Z"
+    },
+    {
+      "id": "awsh_2026-12-05_headnode_l10",
+      "date": "2026-12-05",
+      "weekStart": "2026-12-04",
+      "dayKey": "sat",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.566Z"
+    },
+    {
+      "id": "awsh_2026-12-05_jbog_l10",
+      "date": "2026-12-05",
+      "weekStart": "2026-12-04",
+      "dayKey": "sat",
+      "projectId": "jbog_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.566Z"
+    },
+    {
+      "id": "awsh_2026-12-04_headnode_l10",
+      "date": "2026-12-04",
+      "weekStart": "2026-12-04",
+      "dayKey": "fri",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.566Z"
+    },
+    {
+      "id": "awsh_2026-12-04_jbog_l10",
+      "date": "2026-12-04",
+      "weekStart": "2026-12-04",
+      "dayKey": "fri",
+      "projectId": "jbog_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.566Z"
+    },
+    {
+      "id": "awsh_2026-12-04_teton3pds_rack_l11",
+      "date": "2026-12-04",
+      "weekStart": "2026-12-04",
+      "dayKey": "fri",
+      "projectId": "teton3pds_rack_l11",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-11-30T02:16:58.566Z"
+    },
+    {
+      "id": "awsh_2026-12-03_headnode_l10",
+      "date": "2026-12-03",
+      "weekStart": "2026-11-27",
+      "dayKey": "thu",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-03_jbog_l10",
+      "date": "2026-12-03",
+      "weekStart": "2026-11-27",
+      "dayKey": "thu",
+      "projectId": "jbog_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-03_teton3pds_rack_l11",
+      "date": "2026-12-03",
+      "weekStart": "2026-11-27",
+      "dayKey": "thu",
+      "projectId": "teton3pds_rack_l11",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-03_cm_sw_l10",
+      "date": "2026-12-03",
+      "weekStart": "2026-11-27",
+      "dayKey": "thu",
+      "projectId": "cm_sw_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-02_headnode_l10",
+      "date": "2026-12-02",
+      "weekStart": "2026-11-27",
+      "dayKey": "wed",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-02_jbog_l10",
+      "date": "2026-12-02",
+      "weekStart": "2026-11-27",
+      "dayKey": "wed",
+      "projectId": "jbog_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-02_teton3pds_rack_l11",
+      "date": "2026-12-02",
+      "weekStart": "2026-11-27",
+      "dayKey": "wed",
+      "projectId": "teton3pds_rack_l11",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-02_cm_sw_l10",
+      "date": "2026-12-02",
+      "weekStart": "2026-11-27",
+      "dayKey": "wed",
+      "projectId": "cm_sw_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-01_headnode_l10",
+      "date": "2026-12-01",
+      "weekStart": "2026-11-27",
+      "dayKey": "tue",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-01_jbog_l10",
+      "date": "2026-12-01",
+      "weekStart": "2026-11-27",
+      "dayKey": "tue",
+      "projectId": "jbog_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-01_teton3pds_rack_l11",
+      "date": "2026-12-01",
+      "weekStart": "2026-11-27",
+      "dayKey": "tue",
+      "projectId": "teton3pds_rack_l11",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-12-01_cm_sw_l10",
+      "date": "2026-12-01",
+      "weekStart": "2026-11-27",
+      "dayKey": "tue",
+      "projectId": "cm_sw_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-30_headnode_l10",
+      "date": "2026-11-30",
+      "weekStart": "2026-11-27",
+      "dayKey": "mon",
+      "projectId": "headnode_l10",
+      "input": 125,
+      "inputComment": "",
+      "output": 40,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-30_jbog_l10",
+      "date": "2026-11-30",
+      "weekStart": "2026-11-27",
+      "dayKey": "mon",
+      "projectId": "jbog_l10",
+      "input": 404,
+      "inputComment": "",
+      "output": 194,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-30_teton3pds_rack_l11",
+      "date": "2026-11-30",
+      "weekStart": "2026-11-27",
+      "dayKey": "mon",
+      "projectId": "teton3pds_rack_l11",
+      "input": 24,
+      "inputComment": "",
+      "output": 13,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-30_cm_sw_l10",
+      "date": "2026-11-30",
+      "weekStart": "2026-11-27",
+      "dayKey": "mon",
+      "projectId": "cm_sw_l10",
+      "input": 8,
+      "inputComment": "",
+      "output": 151,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-29_headnode_l10",
+      "date": "2026-11-29",
+      "weekStart": "2026-11-27",
+      "dayKey": "sun",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 11,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-29_jbog_l10",
+      "date": "2026-11-29",
+      "weekStart": "2026-11-27",
+      "dayKey": "sun",
+      "projectId": "jbog_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 179,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-29_teton3pds_rack_l11",
+      "date": "2026-11-29",
+      "weekStart": "2026-11-27",
+      "dayKey": "sun",
+      "projectId": "teton3pds_rack_l11",
+      "input": 9,
+      "inputComment": "",
+      "output": 4,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-29_cm_sw_l10",
+      "date": "2026-11-29",
+      "weekStart": "2026-11-27",
+      "dayKey": "sun",
+      "projectId": "cm_sw_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-28_headnode_l10",
+      "date": "2026-11-28",
+      "weekStart": "2026-11-27",
+      "dayKey": "sat",
+      "projectId": "headnode_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 32,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-28_jbog_l10",
+      "date": "2026-11-28",
+      "weekStart": "2026-11-27",
+      "dayKey": "sat",
+      "projectId": "jbog_l10",
+      "input": 299,
+      "inputComment": "",
+      "output": 288,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-28_teton3pds_rack_l11",
+      "date": "2026-11-28",
+      "weekStart": "2026-11-27",
+      "dayKey": "sat",
+      "projectId": "teton3pds_rack_l11",
+      "input": 6,
+      "inputComment": "",
+      "output": 19,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-28_cm_sw_l10",
+      "date": "2026-11-28",
+      "weekStart": "2026-11-27",
+      "dayKey": "sat",
+      "projectId": "cm_sw_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-27_headnode_l10",
+      "date": "2026-11-27",
+      "weekStart": "2026-11-27",
+      "dayKey": "fri",
+      "projectId": "headnode_l10",
+      "input": 1,
+      "inputComment": "",
+      "output": 49,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-27_jbog_l10",
+      "date": "2026-11-27",
+      "weekStart": "2026-11-27",
+      "dayKey": "fri",
+      "projectId": "jbog_l10",
+      "input": 306,
+      "inputComment": "",
+      "output": 275,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-27_teton3pds_rack_l11",
+      "date": "2026-11-27",
+      "weekStart": "2026-11-27",
+      "dayKey": "fri",
+      "projectId": "teton3pds_rack_l11",
+      "input": 14,
+      "inputComment": "",
+      "output": 15,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-27_cm_sw_l10",
+      "date": "2026-11-27",
+      "weekStart": "2026-11-27",
+      "dayKey": "fri",
+      "projectId": "cm_sw_l10",
+      "input": 0,
+      "inputComment": "",
+      "output": 0,
+      "outputComment": "",
+      "savedAt": "2026-12-01T07:15:18.095Z"
+    },
+    {
+      "id": "awsh_2026-11-26_headnode_l10",
+      "date": "2026-11-26",
+      "weekStart": "2026-11-20",
+      "dayKey": "thu",
+      "projectId": "headnode_l10",
+      "input": 48,
+      "inputComment": "Thursday closeout",
+      "output": 48,
+      "outputComment": "100% shipped",
+      "savedAt": "2026-11-26T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-26_jbog_l10",
+      "date": "2026-11-26",
+      "weekStart": "2026-11-20",
+      "dayKey": "thu",
+      "projectId": "jbog_l10",
+      "input": 190,
+      "inputComment": "Thursday Jbog L10 cutoff",
+      "output": 186,
+      "outputComment": "Target hit",
+      "savedAt": "2026-11-26T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-26_teton3pds_rack_l11",
+      "date": "2026-11-26",
+      "weekStart": "2026-11-20",
+      "dayKey": "thu",
+      "projectId": "teton3pds_rack_l11",
+      "input": 38,
+      "inputComment": "Thursday L11 racks",
+      "output": 38,
+      "outputComment": "Shipped on time",
+      "savedAt": "2026-11-26T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-26_cm_sw_l10",
+      "date": "2026-11-26",
+      "weekStart": "2026-11-20",
+      "dayKey": "thu",
+      "projectId": "cm_sw_l10",
+      "input": 430,
+      "inputComment": "Thursday CM SW L10 cutoff",
+      "output": 425,
+      "outputComment": "Weekly goal met",
+      "savedAt": "2026-11-26T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-25_headnode_l10",
+      "date": "2026-11-25",
+      "weekStart": "2026-11-20",
+      "dayKey": "wed",
+      "projectId": "headnode_l10",
+      "input": 48,
+      "inputComment": "Mid-week peak",
+      "output": 46,
+      "outputComment": "2 delayed",
+      "savedAt": "2026-11-25T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-25_jbog_l10",
+      "date": "2026-11-25",
+      "weekStart": "2026-11-20",
+      "dayKey": "wed",
+      "projectId": "jbog_l10",
+      "input": 175,
+      "inputComment": "Wednesday Jbog L10",
+      "output": 170,
+      "outputComment": "5 deferred",
+      "savedAt": "2026-11-25T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-25_teton3pds_rack_l11",
+      "date": "2026-11-25",
+      "weekStart": "2026-11-20",
+      "dayKey": "wed",
+      "projectId": "teton3pds_rack_l11",
+      "input": 36,
+      "inputComment": "Wednesday L11 racks",
+      "output": 35,
+      "outputComment": "1 QA hold",
+      "savedAt": "2026-11-25T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-25_cm_sw_l10",
+      "date": "2026-11-25",
+      "weekStart": "2026-11-20",
+      "dayKey": "wed",
+      "projectId": "cm_sw_l10",
+      "input": 400,
+      "inputComment": "Wednesday CM SW L10",
+      "output": 394,
+      "outputComment": "6 QA hold",
+      "savedAt": "2026-11-25T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-24_headnode_l10",
+      "date": "2026-11-24",
+      "weekStart": "2026-11-20",
+      "dayKey": "tue",
+      "projectId": "headnode_l10",
+      "input": 44,
+      "inputComment": "Tuesday build",
+      "output": 44,
+      "outputComment": "All passed",
+      "savedAt": "2026-11-24T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-24_jbog_l10",
+      "date": "2026-11-24",
+      "weekStart": "2026-11-20",
+      "dayKey": "tue",
+      "projectId": "jbog_l10",
+      "input": 160,
+      "inputComment": "Tuesday Jbog L10",
+      "output": 160,
+      "outputComment": "All passed",
+      "savedAt": "2026-11-24T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-24_teton3pds_rack_l11",
+      "date": "2026-11-24",
+      "weekStart": "2026-11-20",
+      "dayKey": "tue",
+      "projectId": "teton3pds_rack_l11",
+      "input": 32,
+      "inputComment": "Tuesday L11 racks",
+      "output": 32,
+      "outputComment": "100% complete",
+      "savedAt": "2026-11-24T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-24_cm_sw_l10",
+      "date": "2026-11-24",
+      "weekStart": "2026-11-20",
+      "dayKey": "tue",
+      "projectId": "cm_sw_l10",
+      "input": 375,
+      "inputComment": "Tuesday CM SW L10",
+      "output": 375,
+      "outputComment": "100% complete",
+      "savedAt": "2026-11-24T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-23_headnode_l10",
+      "date": "2026-11-23",
+      "weekStart": "2026-11-20",
+      "dayKey": "mon",
+      "projectId": "headnode_l10",
+      "input": 46,
+      "inputComment": "Monday intake",
+      "output": 45,
+      "outputComment": "98% complete",
+      "savedAt": "2026-11-23T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-23_jbog_l10",
+      "date": "2026-11-23",
+      "weekStart": "2026-11-20",
+      "dayKey": "mon",
+      "projectId": "jbog_l10",
+      "input": 165,
+      "inputComment": "Monday Jbog L10",
+      "output": 160,
+      "outputComment": "5 rework",
+      "savedAt": "2026-11-23T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-23_teton3pds_rack_l11",
+      "date": "2026-11-23",
+      "weekStart": "2026-11-20",
+      "dayKey": "mon",
+      "projectId": "teton3pds_rack_l11",
+      "input": 34,
+      "inputComment": "Monday L11 racks",
+      "output": 32,
+      "outputComment": "2 pending test",
+      "savedAt": "2026-11-23T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-23_cm_sw_l10",
+      "date": "2026-11-23",
+      "weekStart": "2026-11-20",
+      "dayKey": "mon",
+      "projectId": "cm_sw_l10",
+      "input": 390,
+      "inputComment": "Monday CM SW L10",
+      "output": 382,
+      "outputComment": "8 rework",
+      "savedAt": "2026-11-23T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-22_headnode_l10",
+      "date": "2026-11-22",
+      "weekStart": "2026-11-20",
+      "dayKey": "sun",
+      "projectId": "headnode_l10",
+      "input": 28,
+      "inputComment": "Sunday shift",
+      "output": 27,
+      "outputComment": "1 pending QA",
+      "savedAt": "2026-11-22T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-22_jbog_l10",
+      "date": "2026-11-22",
+      "weekStart": "2026-11-20",
+      "dayKey": "sun",
+      "projectId": "jbog_l10",
+      "input": 95,
+      "inputComment": "Sunday Jbog L10",
+      "output": 92,
+      "outputComment": "3 held",
+      "savedAt": "2026-11-22T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-22_teton3pds_rack_l11",
+      "date": "2026-11-22",
+      "weekStart": "2026-11-20",
+      "dayKey": "sun",
+      "projectId": "teton3pds_rack_l11",
+      "input": 18,
+      "inputComment": "Sunday L11 racks",
+      "output": 18,
+      "outputComment": "Cleared",
+      "savedAt": "2026-11-22T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-22_cm_sw_l10",
+      "date": "2026-11-22",
+      "weekStart": "2026-11-20",
+      "dayKey": "sun",
+      "projectId": "cm_sw_l10",
+      "input": 215,
+      "inputComment": "Sunday CM SW L10",
+      "output": 210,
+      "outputComment": "5 deferred",
+      "savedAt": "2026-11-22T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-21_headnode_l10",
+      "date": "2026-11-21",
+      "weekStart": "2026-11-20",
+      "dayKey": "sat",
+      "projectId": "headnode_l10",
+      "input": 30,
+      "inputComment": "Weekend run",
+      "output": 30,
+      "outputComment": "Complete",
+      "savedAt": "2026-11-21T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-21_jbog_l10",
+      "date": "2026-11-21",
+      "weekStart": "2026-11-20",
+      "dayKey": "sat",
+      "projectId": "jbog_l10",
+      "input": 110,
+      "inputComment": "Saturday Jbog L10",
+      "output": 110,
+      "outputComment": "Cleared",
+      "savedAt": "2026-11-21T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-21_teton3pds_rack_l11",
+      "date": "2026-11-21",
+      "weekStart": "2026-11-20",
+      "dayKey": "sat",
+      "projectId": "teton3pds_rack_l11",
+      "input": 20,
+      "inputComment": "Weekend L11 racks",
+      "output": 20,
+      "outputComment": "Cleared",
+      "savedAt": "2026-11-21T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-21_cm_sw_l10",
+      "date": "2026-11-21",
+      "weekStart": "2026-11-20",
+      "dayKey": "sat",
+      "projectId": "cm_sw_l10",
+      "input": 260,
+      "inputComment": "Saturday CM SW L10",
+      "output": 260,
+      "outputComment": "Cleared",
+      "savedAt": "2026-11-21T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-20_headnode_l10",
+      "date": "2026-11-20",
+      "weekStart": "2026-11-20",
+      "dayKey": "fri",
+      "projectId": "headnode_l10",
+      "input": 42,
+      "inputComment": "Previous Fri Headnode L10 lot",
+      "output": 40,
+      "outputComment": "2 held for retest",
+      "savedAt": "2026-11-20T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-20_jbog_l10",
+      "date": "2026-11-20",
+      "weekStart": "2026-11-20",
+      "dayKey": "fri",
+      "projectId": "jbog_l10",
+      "input": 145,
+      "inputComment": "Prev Fri Jbog L10 intake",
+      "output": 140,
+      "outputComment": "5 pending burn-in",
+      "savedAt": "2026-11-20T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-20_teton3pds_rack_l11",
+      "date": "2026-11-20",
+      "weekStart": "2026-11-20",
+      "dayKey": "fri",
+      "projectId": "teton3pds_rack_l11",
+      "input": 26,
+      "inputComment": "Prev Fri L11 racks",
+      "output": 25,
+      "outputComment": "1 cable check",
+      "savedAt": "2026-11-20T17:30:00"
+    },
+    {
+      "id": "awsh_2026-11-20_cm_sw_l10",
+      "date": "2026-11-20",
+      "weekStart": "2026-11-20",
+      "dayKey": "fri",
+      "projectId": "cm_sw_l10",
+      "input": 340,
+      "inputComment": "Prev Fri CM SW L10 batch",
+      "output": 332,
+      "outputComment": "8 pending port check",
+      "savedAt": "2026-11-20T17:30:00"
+    }
+  ],
+  "awsRetention": {
+    "enabled": true,
+    "retentionDays": 30,
+    "cycleStartDate": "2026-11-29",
+    "lastClearedAt": null
+  },
+  "dailyAwsReports": {
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "tetonRows": [
+        {
+          "id": "t1",
+          "name": "Teto3 L11",
+          "capacity": 40,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "t2",
+          "name": "Headnode L10",
+          "capacity": 48,
+          "plan": 48,
+          "actual": ""
+        },
+        {
+          "id": "t3",
+          "name": "Jbog L10",
+          "capacity": 256,
+          "plan": 160,
+          "actual": ""
+        },
+        {
+          "id": "t4",
+          "name": "CM SW L10",
+          "capacity": 400,
+          "plan": 600,
+          "actual": ""
+        }
+      ],
+      "nonTetonRows": [
+        {
+          "id": "n1",
+          "name": "Ambrose",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n2",
+          "name": "BF21",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n3",
+          "name": "Nanaka",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n4",
+          "name": "Penrose",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        }
+      ],
+      "testingStatus": {
+        "tetonRows": [
+          {
+            "id": "ts_t1",
+            "name": "Teto3 L11",
+            "capacity": 40,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_t2",
+            "name": "Headnode L10",
+            "capacity": 48,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_t3",
+            "name": "Jbog L10",
+            "capacity": 256,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_t4",
+            "name": "CM SW L10",
+            "capacity": 400,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          }
+        ],
+        "nonTetonRows": [
+          {
+            "id": "ts_n1",
+            "name": "Ambrose",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n2",
+            "name": "BF21",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n3",
+            "name": "Nanaka",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n4",
+            "name": "Penrose",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          }
+        ]
+      },
+      "gen6": {
+        "day": {
+          "team": "A",
+          "partNo": "B91.11X01.001N / B91.11X01.001P",
+          "hours": [
+            {
+              "hour": "8 - 9 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "9 - 10 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "10 - 11 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "11 - 12 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "12 - 1 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "1 - 2 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "2 - 3 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "3 - 4 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "4 - 5 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "5 - 6 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "6 - 7 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "7 - 8 PM/AM",
+              "value": "",
+              "remarks": ""
+            }
+          ]
+        },
+        "night": {
+          "team": "B",
+          "partNo": "B91.11X01.001N / B91.11X01.001P",
+          "hours": [
+            {
+              "hour": "8 - 9 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "9 - 10 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "10 - 11 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "11 - 12 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "12 - 1 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "1 - 2 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "2 - 3 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "3 - 4 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "4 - 5 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "5 - 6 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "6 - 7 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "7 - 8 PM/AM",
+              "value": "",
+              "remarks": ""
+            }
+          ]
+        }
+      }
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "tetonRows": [
+        {
+          "id": "t1",
+          "name": "Teto3 L11",
+          "capacity": 40,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "t2",
+          "name": "Headnode L10",
+          "capacity": 48,
+          "plan": 48,
+          "actual": ""
+        },
+        {
+          "id": "t3",
+          "name": "Jbog L10",
+          "capacity": 256,
+          "plan": 160,
+          "actual": ""
+        },
+        {
+          "id": "t4",
+          "name": "CM SW L10",
+          "capacity": 400,
+          "plan": 600,
+          "actual": ""
+        }
+      ],
+      "nonTetonRows": [
+        {
+          "id": "n1",
+          "name": "Ambrose",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n2",
+          "name": "BF21",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n3",
+          "name": "Nanaka",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n4",
+          "name": "Penrose",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        }
+      ],
+      "testingStatus": {
+        "tetonRows": [
+          {
+            "id": "ts_t1",
+            "name": "Teto3 L11",
+            "capacity": 40,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_t2",
+            "name": "Headnode L10",
+            "capacity": 48,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_t3",
+            "name": "Jbog L10",
+            "capacity": 256,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_t4",
+            "name": "CM SW L10",
+            "capacity": 400,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          }
+        ],
+        "nonTetonRows": [
+          {
+            "id": "ts_n1",
+            "name": "Ambrose",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n2",
+            "name": "BF21",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n3",
+            "name": "Nanaka",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n4",
+            "name": "Penrose",
+            "capacity": 14,
+            "currentTesting": "",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          }
+        ]
+      },
+      "gen6": {
+        "day": {
+          "team": "A",
+          "partNo": "B91.11X01.001N / B91.11X01.001P",
+          "hours": [
+            {
+              "hour": "8 - 9 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "9 - 10 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "10 - 11 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "11 - 12 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "12 - 1 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "1 - 2 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "2 - 3 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "3 - 4 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "4 - 5 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "5 - 6 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "6 - 7 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "7 - 8 PM/AM",
+              "value": "",
+              "remarks": ""
+            }
+          ]
+        },
+        "night": {
+          "team": "B",
+          "partNo": "B91.11X01.001N / B91.11X01.001P",
+          "hours": [
+            {
+              "hour": "8 - 9 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "9 - 10 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "10 - 11 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "11 - 12 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "12 - 1 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "1 - 2 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "2 - 3 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "3 - 4 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "4 - 5 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "5 - 6 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "6 - 7 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "7 - 8 PM/AM",
+              "value": "",
+              "remarks": ""
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "tetonRows": [
+        {
+          "id": "t1",
+          "name": "Teto3 L11",
+          "capacity": 40,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "t2",
+          "name": "Headnode L10",
+          "capacity": 48,
+          "plan": 48,
+          "actual": ""
+        },
+        {
+          "id": "t3",
+          "name": "Jbog L10",
+          "capacity": 256,
+          "plan": 160,
+          "actual": ""
+        },
+        {
+          "id": "t4",
+          "name": "CM SW L10",
+          "capacity": 400,
+          "plan": 600,
+          "actual": ""
+        }
+      ],
+      "nonTetonRows": [
+        {
+          "id": "n1",
+          "name": "Ambrose",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n2",
+          "name": "BF21",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n3",
+          "name": "Nanaka",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        },
+        {
+          "id": "n4",
+          "name": "Penrose",
+          "capacity": 14,
+          "plan": 10,
+          "actual": ""
+        }
+      ],
+      "testingStatus": {
+        "tetonRows": [
+          {
+            "id": "ts_t1",
+            "name": "Teto3 L11",
+            "capacity": 40,
+            "currentTesting": 10,
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_t2",
+            "name": "Headnode L10",
+            "capacity": 48,
+            "currentTesting": 48,
+            "pendingRetest": "",
+            "pendingPotWt": "49",
+            "rnFailedBlade": "7"
+          },
+          {
+            "id": "ts_t3",
+            "name": "Jbog L10",
+            "capacity": 256,
+            "currentTesting": 160,
+            "pendingRetest": "",
+            "pendingPotWt": "109",
+            "rnFailedBlade": "30"
+          },
+          {
+            "id": "ts_t4",
+            "name": "CM SW L10",
+            "capacity": 400,
+            "currentTesting": "21",
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          }
+        ],
+        "nonTetonRows": [
+          {
+            "id": "ts_n1",
+            "name": "Ambrose",
+            "capacity": 14,
+            "currentTesting": 10,
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n2",
+            "name": "BF21",
+            "capacity": 14,
+            "currentTesting": 10,
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n3",
+            "name": "Nanaka",
+            "capacity": 14,
+            "currentTesting": 10,
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          },
+          {
+            "id": "ts_n4",
+            "name": "Penrose",
+            "capacity": 14,
+            "currentTesting": 10,
+            "pendingRetest": "",
+            "pendingPotWt": "",
+            "rnFailedBlade": ""
+          }
+        ]
+      },
+      "gen6": {
+        "day": {
+          "team": "A",
+          "partNo": "B91.11X01.001N / B91.11X01.001P",
+          "hours": [
+            {
+              "hour": "8 - 9 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "9 - 10 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "10 - 11 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "11 - 12 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "12 - 1 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "1 - 2 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "2 - 3 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "3 - 4 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "4 - 5 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "5 - 6 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "6 - 7 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "7 - 8 PM/AM",
+              "value": "",
+              "remarks": ""
+            }
+          ]
+        },
+        "night": {
+          "team": "B",
+          "partNo": "B91.11X01.001N / B91.11X01.001P",
+          "hours": [
+            {
+              "hour": "8 - 9 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "9 - 10 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "10 - 11 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "11 - 12 AM/PM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "12 - 1 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "1 - 2 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "2 - 3 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "3 - 4 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "4 - 5 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "5 - 6 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "6 - 7 PM/AM",
+              "value": "",
+              "remarks": ""
+            },
+            {
+              "hour": "7 - 8 PM/AM",
+              "value": "",
+              "remarks": ""
+            }
+          ]
+        }
+      }
+    }
+  },
+  "awsGraphSettings": {
+    "title": "AWS Project — Total Input Graph (Friday to Thursday)",
+    "defaultMode": "both",
+    "unit": "",
+    "yAxisMax": "",
+    "targetLine": "",
+    "inputColor": "#6366f1",
+    "outputColor": "#10b981",
+    "showValues": true,
+    "projectTargets": {
+      "headnode_l10": {
+        "input": 48,
+        "output": 48
+      },
+      "jbog_l10": {
+        "input": 256,
+        "output": 256
+      },
+      "teton3pds_rack_l11": {
+        "input": 40,
+        "output": 40
+      },
+      "cm_sw_l10": {
+        "input": 1200,
+        "output": 600
+      }
+    }
+  },
+  "teton3pdsRacks": [
+    {
+      "id": "t3r_mx2jq9bd_04xg",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-11",
+      "rackSerialNo": "4006696362",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "TO",
+      "remarks": "SEND FAE NEED TO REPLACE LEFT CC"
+    },
+    {
+      "id": "t3r_mx2lhwau_1ewi",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-04",
+      "rackSerialNo": "4006696366",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "K2",
+      "remarks": "JBOG 5 SWAPPING GPU"
+    },
+    {
+      "id": "t3r_mx2mpulv_lsje",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-21",
+      "rackSerialNo": "4006696224",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "TO",
+      "remarks": "REMOTING THIS RACK UNDER HQ"
+    },
+    {
+      "id": "t3r_mx2mzxhl_3wn2",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-22",
+      "rackSerialNo": "4006695951",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "WT",
+      "remarks": "THIS RACK UNDER BY HQ"
+    },
+    {
+      "id": "t3r_mx2nc7kn_pd86",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-26",
+      "rackSerialNo": "4006696376",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "FL",
+      "remarks": "STILL RUNNING"
+    },
+    {
+      "id": "t3r_mx2nctvl_y50o",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-16",
+      "rackSerialNo": "4006696404",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "P1",
+      "remarks": "STILL RUNNING"
+    },
+    {
+      "id": "t3r_mx2no2pj_6bgq",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-20",
+      "rackSerialNo": "4006696403",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "K2",
+      "remarks": "JBOG 7 NEED TO REINSERT K2V6 & RISER"
+    },
+    {
+      "id": "t3r_mx2p3odf_8qna",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-18",
+      "rackSerialNo": "4006696282",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "WT",
+      "remarks": "WAITING TO POWER ON"
+    },
+    {
+      "id": "t3r_mx2p3ouz_1po4",
+      "testBay": "Bay 10",
+      "rackLocation": "",
+      "rackSerialNo": "4006696154",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "V1",
+      "remarks": "ALREADY REPLACE RIGHT RPM, NOW WAITING THE BB REPLACE MENT CAUSE OF DAMAGE - JBOG -WAB3JB6470V7Y - NOW ON GOING TO REPLACE BB."
+    },
+    {
+      "id": "t3r_mx2p3pcv_ldpy",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-19",
+      "rackSerialNo": "4006696286",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "WT",
+      "remarks": "ON GOING RUNNING"
+    },
+    {
+      "id": "t3r_mx2p3q6j_wmfd",
+      "testBay": "Bay 10",
+      "rackLocation": "",
+      "rackSerialNo": "4006696266",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "V1",
+      "remarks": "DONE REPLACE LEFT RPM CC, WAITING FOR VI"
+    },
+    {
+      "id": "t3r_mx2ypn1g_0c8s",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-09",
+      "rackSerialNo": "4006696365",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "P1",
+      "remarks": "ON GOING RUNNING"
+    },
+    {
+      "id": "t3r_mx2yu68r_pr41",
+      "testBay": "",
+      "rackLocation": "",
+      "rackSerialNo": "4006696347",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "IO",
+      "remarks": "DONE REPLACE  LAN CABLE"
+    },
+    {
+      "id": "t3r_mx3zpy1u_h7gr",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-06",
+      "rackSerialNo": "4006696364",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "K2",
+      "remarks": "ON GOING DEBUGGING THE JBOG 2 & JBOG 3"
+    },
+    {
+      "id": "t3r_mx41fvkd_i094",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-02",
+      "rackSerialNo": "4006696382",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "K2",
+      "remarks": "HEAD NODE TOP SEND TO FAE"
+    },
+    {
+      "id": "t3r_mx41zqc3_ieba",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-03",
+      "rackSerialNo": "4006696381",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "TO",
+      "remarks": "STILL RUNNING AT CHECKPOINT"
+    },
+    {
+      "id": "t3r_mx41zqs3_hwsg",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-13",
+      "rackSerialNo": "4006696421",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "K2",
+      "remarks": "STILL RUNNING"
+    },
+    {
+      "id": "t3r_mx41zr6k_018m",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-14",
+      "rackSerialNo": "4006696361",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "TO",
+      "remarks": "STILL RUNNING"
+    },
+    {
+      "id": "t3r_mx41zrnr_5uk3",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-15",
+      "rackSerialNo": "4006696383",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "TO",
+      "remarks": "UNDER HQ"
+    },
+    {
+      "id": "t3r_mx42cc1c_qu6u",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-01",
+      "rackSerialNo": "4006696427",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "P1",
+      "remarks": "NEED TO REPLACE PSC"
+    },
+    {
+      "id": "t3r_mx458ycd_ekem",
+      "testBay": "Bay 10",
+      "rackLocation": "RK-26",
+      "rackSerialNo": "4006696377",
+      "rackPartNo": "B91.11X01.002F",
+      "rackStage": "P1",
+      "remarks": "NEED TO REPLACE PSU BOTTOM/ PENDING PART"
+    },
+    {
+      "id": "t3r_mx458zwc_mw0x",
+      "testBay": "",
+      "rackLocation": "",
+      "rackSerialNo": "",
+      "rackPartNo": "",
+      "rackStage": "",
+      "remarks": ""
+    }
+  ],
+  "nonTetonRacks": [
+    {
+      "id": "ntr_1",
+      "testBay": "Bay 5",
+      "rackLocation": "RK-509",
+      "rackSerialNo": "4006696408",
+      "rackPartNo": "100-035911-004",
+      "rackStage": "Testing",
+      "remarks": "DS 1/12: WAB0NS64800FY\nREINSERT · K2V5",
+      "projectName": "Nanaka"
+    },
+    {
+      "id": "ntr_2",
+      "testBay": "Bay 5",
+      "rackLocation": "RK-510",
+      "rackSerialNo": "4006696407",
+      "rackPartNo": "100-035911-004",
+      "rackStage": "Testing",
+      "remarks": "DS 1/12 WAB0NS64803VY:  [#N/A] KR_NK_RAMDISK_LOG_CHECK | AlGrvLogParserD2dErrors was fail on card 506245b9c71f smbus index 3 | [TCK-20261201-153] | State: RS: Repairing | Last Action: AC MANUAL (01/12/2026 14:40) | and rerun stage",
+      "projectName": "Nanaka"
+    },
+    {
+      "id": "ntr_mx2oh65z_p5ki",
+      "testBay": "Bay 8",
+      "rackLocation": "RK-818",
+      "rackSerialNo": "4006696107",
+      "rackPartNo": "100-035911-004",
+      "rackStage": "Pending HQ respond to follow up with AWS",
+      "remarks": "NANAKA VLD BATCH RUN- using part- FAN NEW PN\nAll sleds fails at TC67 NK_RAMDISK_LOG_CHECK: all-in-one_AlGrvFanTest: FAIL.\n\nAccording to the troubleshooting guide, this failure need to replace FAN. However, since all the sled is using fan with a new PN, the test script need to be change by AWS first",
+      "projectName": "Nanaka"
+    },
+    {
+      "id": "ntr_mx2p3699_0jy2",
+      "testBay": "Bay 6",
+      "rackLocation": "RK-611",
+      "rackSerialNo": "4006696317",
+      "rackPartNo": "100-032502-003",
+      "rackStage": "Running L10",
+      "remarks": "BF21\n30/11/26\n2 blades pending replace FAN. Currently FAE offline is taking new part from WH\n2 blades SN: WAA9BF647011Y & WAA9BF64700YY\n\n1/12/2026\n[#214] TT2_INIT_CLEAR | | ERROR | b'Error: failed to connect to 172.25.202.3: Connection refused (os error 111)\\n' | [TCK-20261201-004] | State: BAY: Repairing | Last Action: RECONFIG - TOR SWITCH (01/12/2026 09:57)\n\nDS 1/12: Transfer to BAY 6 station 11",
+      "projectName": "BlackFoot21"
+    },
+    {
+      "id": "ntr_mx2p5sq0_om9y",
+      "testBay": "Bay 6",
+      "rackLocation": "RK-612",
+      "rackSerialNo": "4006696409",
+      "rackPartNo": "100-032502-003",
+      "rackStage": "Running L10",
+      "remarks": "1/12/2026\nWAB0NS648044Y\nWAB0NS64802MY\nWAB0NS64803YY\nWAB0NS648026Y\n4 SLED FAILS AT Found failed item:\n2026-12-01 10:53:33 | ERROR | - Test all-in-one_AlGrvBmcTpmInfo: FAIL\nBased on TSG, need to replace midplane.\n\n[#N/A] NK_RAMDISK_LOG_CHECK | Channel 10 Sub Channel 1 DIMM 0 PN: MDRR548QDBC2-3L000 | [TCK-20261201-147] | State: RS: At repair station | Last Action: AC MANUAL (01/12/2026 14:25) | and rerun stage",
+      "projectName": "Nanaka"
+    },
+    {
+      "id": "ntr_mx2phz8z_kmnx",
+      "testBay": "Bay 8",
+      "rackLocation": "RK-813",
+      "rackSerialNo": "4006696314",
+      "rackPartNo": "100-032502-003",
+      "rackStage": "Running",
+      "remarks": "Running",
+      "projectName": "Penrose"
+    },
+    {
+      "id": "ntr_mx2pmwkw_988i",
+      "testBay": "Bay 8",
+      "rackLocation": "RK-812",
+      "rackSerialNo": "4006696313",
+      "rackPartNo": "100-032502-003",
+      "rackStage": "FAIL : PR_SEIZO_INTERCONN",
+      "remarks": "on hold- waiting for 813 to pass due to insufficient shuffleloopback",
+      "projectName": "Penrose"
+    },
+    {
+      "id": "ntr_mx2pvub4_anv0",
+      "testBay": "Bay 8",
+      "rackLocation": "RK-811",
+      "rackSerialNo": "4006696315",
+      "rackPartNo": "100-032502-003",
+      "rackStage": "WT",
+      "remarks": "Waiting for other racks to pass to use shuffleloopback",
+      "projectName": "Penrose"
+    },
+    {
+      "id": "ntr_mx4jvjn0_9055",
+      "testBay": "Bay 8",
+      "projectName": "Penrose",
+      "rackLocation": "RK-819",
+      "rackSerialNo": "4006695847",
+      "rackPartNo": "WY-100-047446-002",
+      "rackStage": "FAIL-need to replace shufflebox",
+      "remarks": "Pending shufflebox from DHL\nbuyer inform might received on 7/12"
+    },
+    {
+      "id": "ntr_mx4jvmki_h064",
+      "testBay": "",
+      "projectName": "",
+      "rackLocation": "",
+      "rackSerialNo": "",
+      "rackPartNo": "",
+      "rackStage": "",
+      "remarks": ""
+    }
+  ],
+  "awsProjectNotes": [],
+  "hqAwsMonitoring": [
+    {
+      "id": "hqm_1",
+      "rackBlade": "L11 stage",
+      "serialNo": "4006695954",
+      "location": "RK-1201",
+      "remarks": "12/1/26 - AWS still on reviewing the result. last week, they go holiday",
+      "date": "2026-11-18",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_2",
+      "rackBlade": "L11 rack",
+      "serialNo": "4006695951",
+      "location": "RK-1115",
+      "remarks": "12/1/26 - AWS still on reviewing the result. last week, they go holiday",
+      "date": "2026-11-18",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_3",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW644424Y",
+      "location": "RK-421",
+      "remarks": "3units for validate SW SEIZO-Hashill 11/10/26",
+      "date": "2026-11-10",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_4",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6445BMY",
+      "location": "RK-421",
+      "remarks": "3units for validate SW SEIZO-Hashill 11/10/26",
+      "date": "2026-11-10",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_5",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW644434Y",
+      "location": "RK-421",
+      "remarks": "3units for validate SW SEIZO-Hashill 11/10/26",
+      "date": "2026-11-10",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx44jl6y_hf3m",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64321VY",
+      "location": "RK-408",
+      "remarks": "2 units for debug - Hashill 10/26",
+      "date": "2026-10-26",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx44jn3w_fhm0",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64321XY",
+      "location": "RK-408",
+      "remarks": "2 units for debug - Hashill 10/26",
+      "date": "2026-10-26",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx44jn9q_xdwj",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64456NY",
+      "location": "RK-416",
+      "remarks": "3 units for PCIe team remote- Arun, Andrew 11/11",
+      "date": "2026-11-11",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx44jng7_dhax",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6460VWY",
+      "location": "RK-410",
+      "remarks": "3 units for PCIe team remote- Arun, Andrew 11/11",
+      "date": "2026-11-11",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx44nbzj_9j29",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6463N4Y",
+      "location": "RK-410",
+      "remarks": "3 units for PCIe team remote- Arun, Andrew 11/11",
+      "date": "2026-11-11",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45yzzy_4bxz",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6474TAY",
+      "location": "RK-415",
+      "remarks": "Reserved for HQ to check failure on T2PDS_SW_SEIZO_FW_UPDATE test failed\nAlready raise ticket JIRA - 11/23/26",
+      "date": "2026-11-23",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z08v_ctof",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6474TBY",
+      "location": "RK-415",
+      "remarks": "Reserved for HQ to check failure on T2PDS_SW_SEIZO_FW_UPDATE test failed Already raise ticket JIRA - 11/23/26",
+      "date": "2026-11-23",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z0el_5lx7",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6474TCY",
+      "location": "RK-415",
+      "remarks": "Reserved for HQ to check failure on T2PDS_SW_SEIZO_FW_UPDATE test failed Already raise ticket JIRA - 11/23/26",
+      "date": "2026-11-23",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z0js_fsgk",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW647335Y",
+      "location": "RK422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved\nUnder AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z0ol_xztj",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW647334Y",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z0te_4qb0",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW647333Y",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z0y7_0txo",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64757NY",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z13e_kp2z",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW647331Y",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z3ke_g43m",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW647330Y",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx45z3qn_5dcl",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64732ZY",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx49u1ta_zqar",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64733LY",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx49u27b_dxs0",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64732XY",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx49u2kk_2b9e",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW64733KY",
+      "location": "RK-422",
+      "remarks": "Under HQ/AWS - 11/24/26 reserved Under AWS Remote by K2 Ariel",
+      "date": "2026-11-24",
+      "status": "Under AWS Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx4a18om_nyy5",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6482PGY",
+      "location": "RK-421",
+      "remarks": "NSK 565-000162-003 HQ would like to run some test for this issue blade",
+      "date": "2026-12-01",
+      "status": "Under HQ Monitoring",
+      "dateRelease": ""
+    },
+    {
+      "id": "hqm_mx4a191r_etfz",
+      "rackBlade": "L10 CM SW",
+      "serialNo": "WAB3SW6483D0Y",
+      "location": "RK-421",
+      "remarks": "NSK 565-000162-003 HQ would like to run some test for this issue blade",
+      "date": "2026-12-01",
+      "status": "Under HQ Monitoring",
+      "dateRelease": ""
+    }
+  ]
+}
