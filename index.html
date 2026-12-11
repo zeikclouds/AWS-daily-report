@@ -8,8 +8,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- ==================== AUTH SCREEN: SPLIT LOGIN & SIGN UP ==================== -->
-  <div class="auth-overlay" id="authOverlay">
+  <div class="auth-overlay" id="authOverlay" hidden>
     <div class="auth-split">
       <!-- Left Curved Navy Hero Panel -->
       <div class="auth-hero-pane">
@@ -164,7 +163,7 @@
     </div>
   </div>
 
-  <div class="app-shell" id="appShell" hidden>
+  <div class="app-shell" id="appShell">
     <!-- Sidebar Navigation -->
     <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
       <div class="sidebar-header">
@@ -324,9 +323,6 @@
           <button type="button" class="btn btn-secondary" id="quickAddEmployeeBtn" data-admin-only="true">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
             <span>New Account</span>
-          </button>
-          <button type="button" class="btn btn-ghost btn-sm" id="topbarSignOutBtn" title="Sign out of current account">
-            Sign Out
           </button>
           <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="Toggle dark mode" title="Toggle light/dark theme">
             <svg class="sun-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>

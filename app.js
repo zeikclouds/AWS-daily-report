@@ -58,7 +58,7 @@
 
   const ui = {
     view: "employees",
-    currentUserId: D.getSessionAccountId(),
+    currentUserId: null,
     activeEmployeeId: null,
     revealedPasswords: new Set(),
     dashWeekStart: D.getFridayStartIso(new Date()),
@@ -342,15 +342,19 @@
     const appShell = $("appShell");
 
     if (!user) {
-      D.setSessionAccountId(null);
-      ui.currentUserId = null;
-      authOverlay.hidden = false;
-      appShell.hidden = true;
-      return false;
+      const admin = state.employees.find((e) => e.roleType === "admin") ||
+        D.createDefaultAdminAccount();
+      ui.currentUserId = admin.id;
+      D.setSessionAccountId(admin.id);
+      if (!state.employees.some((e) => e.id === admin.id)) {
+        state.employees.unshift(admin);
+        D.saveState(state);
+      }
+      return applyAccessControls();
     }
 
-    authOverlay.hidden = true;
-    appShell.hidden = false;
+    if (authOverlay) authOverlay.hidden = true;
+    if (appShell) appShell.hidden = false;
 
     const isAdmin = user.roleType === "admin";
 
@@ -7125,26 +7129,6 @@
   }
 
   function bindEvents() {
-    // Auth Screen (Login & Register)
-    document.querySelectorAll("[data-auth-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => switchAuthTab(btn.dataset.authTab));
-    });
-    $("loginForm").addEventListener("submit", handleLoginSubmit);
-    $("registerForm").addEventListener("submit", handleRegisterSubmit);
-    $("authThemeToggleBtn").addEventListener("click", toggleTheme);
-    $("forgotPwdLink").addEventListener("click", () => {
-      const note = $("forgotPwdNote");
-      if (note) note.hidden = !note.hidden;
-    });
-    $("fillAdminBtn").addEventListener("click", () => {
-      const admin =
-        state.employees.find((e) => e.roleType === "admin") ||
-        D.createDefaultAdminAccount();
-      $("loginAccountId").value = admin.code;
-      $("loginPassword").value = admin.password;
-      $("loginAccountId").focus();
-    });
-
     // Reusable Password Show/Hide Buttons
     document.querySelectorAll("[data-toggle-pwd]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -7156,8 +7140,7 @@
       });
     });
 
-    // Sign Out & Change Password
-    $("topbarSignOutBtn").addEventListener("click", handleSignOut);
+    // Change Password
     $("changePasswordForm").addEventListener("submit", handleChangePasswordSubmit);
 
     // Account Role Selector in Modal
@@ -9195,6 +9178,11 @@
 
   function init() {
     initTheme();
+    const admin = state.employees.find((e) => e.roleType === "admin");
+    if (admin) {
+      ui.currentUserId = admin.id;
+      D.setSessionAccountId(admin.id);
+    }
     bindEvents();
     D.onLanStatusChange(renderLanSyncUi);
     D.onRemoteState(handleRemoteStateUpdate);
